@@ -1,5 +1,85 @@
 [
   {
+    "headline": "Trump effectively ended asylum. Advocates look to the Supreme Court to restore it",
+    "summary": "Trump's sweeping immigration changes — an asylum ban, mass firings and new legal maneuvers — have all but ended asylum. The high court will soon consider whether some shifts deny people due process.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/27/nx-s1-6037854/trump-effectively-ended-asylum-supreme-court",
+    "image_url": null,
+    "published_at": "2026-11-27T10:00:00.000Z"
+  },
+  {
+    "headline": "After Democrats' midterm wins, some hope attacks on DEI will ease",
+    "summary": "After the midterms, a Democratic congressman declared that DEI is back. What does Democrats' ascendance portend for diversity initiatives that the Trump administration relentlessly attacked?",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/26/nx-s1-6036795-e1/after-democrats-midterm-wins-some-hope-attacks-on-dei-will-ease",
+    "image_url": null,
+    "published_at": "2026-11-26T23:06:14.000Z"
+  },
+  {
+    "headline": "Storms disrupt Thanksgiving travel. And, FCC violated ABC's free speech, judge says",
+    "summary": "The East Coast's weather is a major concern this holiday, as it could lead to coastal flooding. And, the judge says the FCC can't punish ABC for satire Trump doesn't like.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/26/g-s1-155950/up-first-newsletter-thanksgiving-weather-travel-trump-tariffs-iowa-detonation-fcc-free-speech",
+    "image_url": null,
+    "published_at": "2026-11-26T12:24:29.000Z"
+  },
+  {
+    "headline": "Trump administration proposes new tariffs on goods from major U.S. trading partners",
+    "summary": "President Trump's new proposed tariffs are already meeting pushback from Democrats and some free trade advocates.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/26/nx-s1-6054103/trump-administration-proposes-new-tariffs-on-goods-from-major-u-s-trading-partners",
+    "image_url": null,
+    "published_at": "2026-11-26T11:43:47.000Z"
+  },
+  {
+    "headline": "Sen. Tim Kaine, D-Va., shares why he opposes Trump's proposed tariffs",
+    "summary": "NPR's A Martinez speaks with Virginia Sen. Tim Kaine about the Democrat's opposition to President Trump's new tariffs.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/26/nx-s1-6053944/sen-tim-kaine-d-va-shares-why-he-opposes-trumps-proposed-tariffs",
+    "image_url": null,
+    "published_at": "2026-11-26T11:43:10.000Z"
+  },
+  {
+    "headline": "Court lets Puerto Rico governor fire firm that runs the island's troubled power grid",
+    "summary": "LUMA Energy took over the electric grid five years ago. The court's ruling nullifies its contract, and gives the government a year to find a new operator.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/26/nx-s1-6054139/court-rules-puerto-ricos-governor-can-fire-company-that-runs-troubled-power-grid",
+    "image_url": null,
+    "published_at": "2026-11-26T09:44:20.000Z"
+  },
+  {
+    "headline": "U.S. Judge rules FCC violated ABC's free speech rights to please Trump",
+    "summary": "A federal judge has blocked the Trump administration from moving to review all local broadcast licenses held by ABC. The stations air in six of the largest U.S. markets.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/26/nx-s1-6000576/fcc-disney-abc-first-amendment-trump-brendan-carr",
+    "image_url": null,
+    "published_at": "2026-11-26T05:23:18.000Z"
+  },
+  {
+    "headline": "Group of Senate Democrats push to add freshman to leadership",
+    "summary": "Several Democratic senators have been signaling this move, saying the party needs to acknowledge the diverse class of incoming freshman that catapulted the party to victory in November.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/25/g-s1-155518/senate-democrats-freshman-leadership-schumer-van-hollen",
+    "image_url": null,
+    "published_at": "2026-11-25T17:30:47.000Z"
+  },
+  {
+    "headline": "Republican wants FBI and CIA answers before questioning Nvidia chief",
+    "summary": "\"The public is rightly concerned,\" says the Republican lawmaker, who wants to know what the FBI and CIA knew about potential national security threats and whether Jensen Huang was warned.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/25/nx-s1-6052417/nvidia-jensen-huang-reaction-republicans-congress-investigation",
+    "image_url": null,
+    "published_at": "2026-11-25T11:50:05.000Z"
+  },
+  {
+    "headline": "Moving to Florida may become a choice of some Republicans after midterms",
+    "summary": "In Florida, Republicans kept power of state government after the midterms. It's now the largest state where the GOP is still in charge.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/24/nx-s1-6050930/moving-to-florida-may-become-a-choice-of-some-republicans-after-midterms",
+    "image_url": null,
+    "published_at": "2026-11-24T22:54:01.000Z"
+  },
+  {
     "headline": "House set to vote to impeach Hegseth. And, SCOTUS allows border wall work to proceed",
     "summary": "The House could vote to impeach Hegseth, but removing him from office will be tough. And, SCOTUS ruled that a federal judge did not have the authority to halt border wall construction.",
     "publisher": "NPR",
@@ -1518,85 +1598,5 @@
     "url": "https://www.npr.org/2026/10/19/nx-s1-6005195/michigans-democratic-senate-candidate-abdul-el-sayed-campaigns-in-gop-stronghold",
     "image_url": null,
     "published_at": "2026-10-19T08:46:18.000Z"
-  },
-  {
-    "headline": "Democrats — and Elon Musk — continue to dominate midterm campaign fundraising",
-    "summary": "Democratic candidates are on offense with fundraising, and Republican super PACs continue to play defense heading into the final weeks of the midterm.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/19/nx-s1-6004922/democrats-republicans-elon-musk-super-pacs-campaign-fundraising",
-    "image_url": null,
-    "published_at": "2026-10-19T08:45:40.000Z"
-  },
-  {
-    "headline": "What does a White House press secretary do?",
-    "summary": "Katie Zacharia's short time as White House press secretary has brought renewed attention to the high-profile role.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/18/nx-s1-6006807/what-does-a-white-house-press-secretary-do",
-    "image_url": null,
-    "published_at": "2026-10-19T01:41:24.000Z"
-  },
-  {
-    "headline": "Congress reacts to executive order exempting Russia from economic sanctions",
-    "summary": "NPR's Eric McDaniel reports on how Congress has reacted to President Trump's executive order exempting Russia from economic sanctions.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/18/nx-s1-6007363/congress-reacts-to-executive-order-exempting-russia-from-economic-sanctions",
-    "image_url": null,
-    "published_at": "2026-10-18T21:00:11.000Z"
-  },
-  {
-    "headline": "Greensboro, NC students protest the absence of early voting sites on campus",
-    "summary": "NPR's Ayesha Rascoe talks to North Carolina A&T student Shia Rozier about disappointment with early voting sites in Greensboro.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/18/nx-s1-6006791/greensboro-nc-students-protest-the-absence-of-early-voting-sites-on-campus",
-    "image_url": null,
-    "published_at": "2026-10-18T12:07:18.000Z"
-  },
-  {
-    "headline": "What role does the White House Press Secretary play in the Trump era?",
-    "summary": "NPR's Ayesha Rascoe asks Adm. John Kirby, who had spokesperson roles in the Obama and Biden administrations, about the utility of the role of the White House Press Secretary.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/18/nx-s1-6005279/what-role-does-the-white-house-press-secretary-play-in-the-trump-era",
-    "image_url": null,
-    "published_at": "2026-10-18T12:01:03.000Z"
-  },
-  {
-    "headline": "Politics chat: Zelenskyy on Trump, Democrats bring in the money for midterms",
-    "summary": "From Russia to AI to Iran, President Trump has taken political stances that put him at odds with much of the electorate.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/18/nx-s1-6005192/politics-chat-zelenskyy-on-trump-democrats-bring-in-the-money-for-midterms",
-    "image_url": null,
-    "published_at": "2026-10-18T12:01:01.000Z"
-  },
-  {
-    "headline": "Trump defers federal diesel taxes to help farmers, but states issue warnings",
-    "summary": "President Trump's executive order deferring federal taxes on diesel is aimed at helping farmers but it's more complicated than it sounds and states are warning drivers they may owe taxes later.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/18/nx-s1-5996662/trump-suspends-federal-diesel-taxes-to-help-farmers-but-states-issue-warnings",
-    "image_url": null,
-    "published_at": "2026-10-18T12:00:57.000Z"
-  },
-  {
-    "headline": "With an ad aimed at Trump, this Republican exposed GOP angst about Latino voters",
-    "summary": "Rep. María Elvira Salazar filmed an ad warning the president that he's \"gone too far\" on immigration. It reflected concern among some Republicans that their gains with Latino voters could be at risk.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/18/nx-s1-5978762/maria-elvira-salazar-immigration-trump",
-    "image_url": null,
-    "published_at": "2026-10-18T09:00:00.000Z"
-  },
-  {
-    "headline": "Fraud, affordability and Trump policies drive friction in Minnesota Senate debate",
-    "summary": "The major party candidates for Minnesota's U.S. Senate seat faced off in an hourlong debate Friday on MPR News with fraud, affordability and fallout from the Trump administration's policies as key points of friction.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/17/nx-s1-6004910/minn-us-senate-race",
-    "image_url": null,
-    "published_at": "2026-10-17T11:43:14.000Z"
-  },
-  {
-    "headline": "Week in Politics: Trump's Russian diesel deal update; why the DOJ is suing California",
-    "summary": "We look at where things are in the deal President Trump says he made to import Russian diesel, plus the reason why the Justice Department is suing California.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/17/nx-s1-5998079/week-in-politics-trumps-russian-diesel-deal-update-why-the-doj-is-suing-california",
-    "image_url": null,
-    "published_at": "2026-10-17T11:43:08.000Z"
   }
 ]

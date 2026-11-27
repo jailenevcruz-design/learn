@@ -1,5 +1,85 @@
 [
   {
+    "headline": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
+    "summary": "The case has become one of the most prominent in France's reckoning with sexual violence, as the #MeToo movement has faced resistance in the country, particularly in the arts.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france",
+    "image_url": null,
+    "published_at": "2026-11-27T11:49:50.000Z"
+  },
+  {
+    "headline": "As UN Secretary General's last day approaches, search for his replacement continues",
+    "summary": "The UN Secretary General's term ends this year, but the big powers at the UN have been unable to agree on a replacement. UN watchers worry that there will be little time to get up to speed.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/27/nx-s1-6050907/as-un-secretary-generals-last-day-approaches-search-for-his-replacement-continues",
+    "image_url": null,
+    "published_at": "2026-11-27T09:46:13.000Z"
+  },
+  {
+    "headline": "Strobe Talbott, former Time magazine reporter and deputy secretary of state, has died",
+    "summary": "Strobe Talbott, a former Time magazine reporter who later served as deputy secretary of state under President Bill Clinton and then headed the Brookings Institution, died Thursday. He was 80.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/27/g-s1-155990/strobe-talbott-obit",
+    "image_url": null,
+    "published_at": "2026-11-27T06:12:45.000Z"
+  },
+  {
+    "headline": "Congo Ebola outbreak reaches 12,000 cases as some responders evacuate",
+    "summary": "As the fast-moving outbreak continues to spread in eastern Congo, fighting between rebels and the army is disrupting efforts to contain the spread of the disease.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/26/g-s1-155957/congo-ebola-responders",
+    "image_url": null,
+    "published_at": "2026-11-26T13:47:09.000Z"
+  },
+  {
+    "headline": "North Korea's Kim vows to build more nuclear weapons after ignoring Trump's overture",
+    "summary": "Leader Kim Jong Un reportedly visited facilities that produce nuclear ingredients and called for building more nuclear weapons to cope with threats from the U.S. and South Korea.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/26/g-s1-155955/north-korea-kim-nuclear-weapons-trump",
+    "image_url": null,
+    "published_at": "2026-11-26T13:31:28.000Z"
+  },
+  {
+    "headline": "Storms disrupt Thanksgiving travel. And, FCC violated ABC's free speech, judge says",
+    "summary": "The East Coast's weather is a major concern this holiday, as it could lead to coastal flooding. And, the judge says the FCC can't punish ABC for satire Trump doesn't like.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/26/g-s1-155950/up-first-newsletter-thanksgiving-weather-travel-trump-tariffs-iowa-detonation-fcc-free-speech",
+    "image_url": null,
+    "published_at": "2026-11-26T12:24:29.000Z"
+  },
+  {
+    "headline": "How American Thanksgiving took root — and evolved — in Liberia",
+    "summary": "The first settlers of Liberia were African Americans who brought along the holiday of Thanksgiving — which has evolved to reflect the history and identity of this new nation.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/25/nx-s1-6048614/thanksgiving-liberia-gratitude-prayer",
+    "image_url": null,
+    "published_at": "2026-11-25T14:14:34.000Z"
+  },
+  {
+    "headline": "Army to detonate tons of lead azide after delays. And, Abrego Garcia leaves U.S.",
+    "summary": "Authorities have evacuated a 5-mile radius to prepare to dispose of thousands of pounds of lead azide. And, after a nearly two-year legal battle, Kilmar Abrego Garcia's has voluntarily left the U.S.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/25/g-s1-155493/up-first-newsletter-iowa-detonation-kilmar-abrego-garcia-nvidia-jensen-huang",
+    "image_url": null,
+    "published_at": "2026-11-25T12:18:09.000Z"
+  },
+  {
+    "headline": "Republican wants FBI and CIA answers before questioning Nvidia chief",
+    "summary": "\"The public is rightly concerned,\" says the Republican lawmaker, who wants to know what the FBI and CIA knew about potential national security threats and whether Jensen Huang was warned.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/25/nx-s1-6052417/nvidia-jensen-huang-reaction-republicans-congress-investigation",
+    "image_url": null,
+    "published_at": "2026-11-25T11:50:05.000Z"
+  },
+  {
+    "headline": "Greetings from Mount Kilimanjaro, Africa's highest point in all its splendor",
+    "summary": "Climbing tall mountains like Kilimanjaro is a study in contrasts — from beating sun to freezing nights, fire and snow.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/25/nx-s1-6051429/mount-kilimanjaro-africa-tanzania",
+    "image_url": null,
+    "published_at": "2026-11-25T11:00:00.000Z"
+  },
+  {
     "headline": "'Like gods reigning over humans': Many defectors see daughter of North Korea's Kim as heir apparent",
     "summary": "Little is known about her except that she's reportedly about 13 and named Kim Ju Ae, but Korea's spy agency says she's likely her father's heir.",
     "publisher": "NPR",
@@ -1518,85 +1598,5 @@
     "url": "https://www.npr.org/2026/10/09/nx-s1-5996912/trump-says-u-s-to-get-diesel-from-russia-relaxing-pressure-on-moscow-to-ease-prices-before-midterms",
     "image_url": null,
     "published_at": "2026-10-09T21:24:13.000Z"
-  },
-  {
-    "headline": "Did Russia play by the rules in reporting lab worker's death?",
-    "summary": "A global treaty signed by 197 countries — including Russia — requires reporting any death that could be a sign of an outbreak to come.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/09/g-s1-147295/russia-lab-death-pneumonia-plague",
-    "image_url": null,
-    "published_at": "2026-10-09T16:43:45.000Z"
-  },
-  {
-    "headline": "Trump says U.S. won't attack Iran before midterms. And, ICE agent shoots man in NYC",
-    "summary": "Trump announced that the U.S. will not attack Iran ahead of the midterms. And, a 28-year-old man is receiving treatment at the hospital after an ICE agent shot him in the neck.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/09/g-s1-147455/up-first-newsletter-hurricane-isaias-ukraine-russia-trump-iran-ice-shooting",
-    "image_url": null,
-    "published_at": "2026-10-09T11:37:04.000Z"
-  },
-  {
-    "headline": "South African human rights lawyer Navi Pillay wins the Nobel Peace Prize",
-    "summary": "South African human rights lawyer Navi Pillay wins the 2026 Nobel Peace Prize for advancing human rights and international law.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/08/nx-s1-5994952/nobel-peace-prize",
-    "image_url": null,
-    "published_at": "2026-10-09T08:23:16.000Z"
-  },
-  {
-    "headline": "Norwegian Nobel Committee awards this year's Peace Prize",
-    "summary": "The Norwegian Nobel Committee have announced that XXX has won this years Nobel Peace Prize.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/09/nx-s1-5994952/norwegian-nobel-committee-awards-this-years-peace-prize",
-    "image_url": null,
-    "published_at": "2026-10-09T08:23:16.000Z"
-  },
-  {
-    "headline": "The long-deployed USS Lincoln returns home to San Diego Bay",
-    "summary": "The USS Abraham Lincoln aircraft carrier has returned home after a record-setting uninterrupted time at sea supporting the Iran war. The extended deployment drew attention following reports of crew stress and supply shortages.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/08/nx-s1-5995911/the-long-deployed-uss-lincoln-returns-home-to-san-diego-bay",
-    "image_url": null,
-    "published_at": "2026-10-09T00:05:48.000Z"
-  },
-  {
-    "headline": "New U.S. indictment charges former Venezuelan President Nicolás Maduro with torture",
-    "summary": "U.S. authorities added new torture charges to their case against former Venezuelan President Nicolás Maduro, ramping up pressure on the ousted authoritarian leader already fighting drug trafficking allegations.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/08/nx-s1-5995360/venezuela-nicolas-maduro-torture-charges",
-    "image_url": null,
-    "published_at": "2026-10-08T16:05:37.000Z"
-  },
-  {
-    "headline": "South Korea to recall its ambassador to Ukraine over North Korean POW dispute",
-    "summary": "The South Korean announcement on Thursday came days after its President Lee Jae Myung threatened unspecified punitive steps if Ukraine refuses to apologize over the revelation.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/08/g-s1-147115/south-korea-to-recall-its-ambassador-to-ukraine-over-north-korean-pow-dispute",
-    "image_url": null,
-    "published_at": "2026-10-08T12:13:54.000Z"
-  },
-  {
-    "headline": "South Korea test-flies its first domestically developed hypersonic weapon",
-    "summary": "The test follows North Korea's recent hypersonic missile test. Tensions between the Koreas have increased after land mine explosions injured three South Korean soldiers near the border. North Korea denies responsibility.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/08/g-s1-147113/south-korea-test-flies-its-first-domestically-developed-hypersonic-weapon",
-    "image_url": null,
-    "published_at": "2026-10-08T12:01:34.000Z"
-  },
-  {
-    "headline": "Isaias intensifies to hurricane. And, judge orders Pike execution evidence preserved",
-    "summary": "People in the Gulf are preparing for bad weather this weekend after Isaias intensified into a hurricane. And, a judge has ordered Christa Pike's failed execution evidence be preserved.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/08/g-s1-147105/up-first-newsletter-hurricane-isaias-house-elections-christa-pike-nidal-hasan-cnn-ms-now-politico",
-    "image_url": null,
-    "published_at": "2026-10-08T11:35:22.000Z"
-  },
-  {
-    "headline": "Russian strikes on Ukraine's public buses leave 30 dead as blackouts worsen in Kyiv",
-    "summary": "Russia and Ukraine are locked in a long-range aerial war while their armies remain largely deadlocked on the front line, more than 4 1/2 years since Moscow's full-scale invasion.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/08/g-s1-147106/russia-ukraine-war",
-    "image_url": null,
-    "published_at": "2026-10-08T11:25:28.000Z"
   }
 ]
