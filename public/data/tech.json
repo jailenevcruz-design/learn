@@ -1,5 +1,245 @@
 [
   {
+    "headline": "Jensen Huang’s testimony does not compute",
+    "summary": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a public hearing on Thursday that might have made things even worse. Everyone seems to have questions a…",
+    "publisher": "The Verge",
+    "url": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+    "image_url": null,
+    "published_at": "2026-12-04T15:03:43.000Z"
+  },
+  {
+    "headline": "The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday",
+    "summary": "Many of our favorite gadgets are back to full price now that Black Friday and Cyber Monday are behind us, but thankfully, that’s not the case with Google’s latest smartwatch. The 41mm, GPS-enabled Google Pixel Watch 5 is still going for $284.99 ($115 off) in black at Amazon, matching its Black Friday low. Other colors…",
+    "publisher": "The Verge",
+    "url": "https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale",
+    "image_url": null,
+    "published_at": "2026-12-04T15:01:58.000Z"
+  },
+  {
+    "headline": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+    "summary": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+    "image_url": null,
+    "published_at": "2026-12-04T14:29:53.000Z"
+  },
+  {
+    "headline": "Data centers and startups face big changes with new permitting bill",
+    "summary": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+    "image_url": null,
+    "published_at": "2026-12-04T14:14:01.000Z"
+  },
+  {
+    "headline": "The Kindle is finally a great gadget",
+    "summary": "The Kindle, Kindle Colorsoft, and Kindle Paperwhite. You do not need all three. I don't think I've ever described a Kindle as an impressive piece of hardware. Come to think of it, I'm not sure I've ever really described a Kindle at all. What is there to say? For so many years, Amazon's wildly successful e-readers have…",
+    "publisher": "The Verge",
+    "url": "https://www.theverge.com/tech/1049015/kindle-paperwhite-colorsoft-review",
+    "image_url": null,
+    "published_at": "2026-12-04T14:00:00.000Z"
+  },
+  {
+    "headline": "DoorDash systems were hacked using ‘automated AI tools’",
+    "summary": "DoorDash has revealed a data breach that exposed the address and contact information of its users after being hit by a cyberattack in November. According to the notice released by DoorDash, hackers accessed its systems using automated AI tools, and users who have had their information exposed have been directly contact…",
+    "publisher": "The Verge",
+    "url": "https://www.theverge.com/tech/1050304/doordash-november-cyberattack-ai-tools-data-breach",
+    "image_url": null,
+    "published_at": "2026-12-04T13:57:34.000Z"
+  },
+  {
+    "headline": "Valve’s canceled indie showcase has left some developers scrambling",
+    "summary": "A screenshot from Jigsaw Panic, a game affected by Steam’s Next Fest cancelation. Sebastian Asaro started making games in 2020 when he learned he was going to become a father, which inspired the upcoming title Barty's Adventure. He planned to showcase the game during Steam's February Next Fest event, a virtual festival…",
+    "publisher": "The Verge",
+    "url": "https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled",
+    "image_url": null,
+    "published_at": "2026-12-04T13:00:00.000Z"
+  },
+  {
+    "headline": "The biggest obstacle to runaway AI is paying for compute",
+    "summary": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+    "image_url": null,
+    "published_at": "2026-12-04T13:00:00.000Z"
+  },
+  {
+    "headline": "AI video can now reframe reality, making it harder than ever to tell what’s real",
+    "summary": "Bo Moore, the author of this story, accurately depicted in his living room — from a camera angle where no real camera exists. | Image by Bo Moore / The Verge AI-generated video isn't real. But how would you feel about a video that started with real footage, showed you real people, but also presented them from fake came…",
+    "publisher": "The Verge",
+    "url": "https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat",
+    "image_url": null,
+    "published_at": "2026-12-04T12:00:00.000Z"
+  },
+  {
+    "headline": "Googlebooks now let you remap Caps Lock",
+    "summary": "The Quick Insert key cohabits the usual Caps Lock button on Googlebooks, but now you can ramap it for a traditional Caps key experience. | Photo: Antonio G. Di Benedetto / The Verge Google has addressed a notable gripe on Googlebook devices: you can now have a dedicated Caps Lock key again instead of relying on Shift k…",
+    "publisher": "The Verge",
+    "url": "https://www.theverge.com/tech/1050286/googlebook-caps-lock-quick-insert-key-remapping",
+    "image_url": null,
+    "published_at": "2026-12-04T11:02:49.000Z"
+  },
+  {
+    "headline": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+    "summary": "Tech Zity Vilnius, a tech campus that has ambitions to become Europe’s largest, officially opened its doors as Lithuania's burgeoning tech scene is scaling up.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+    "image_url": null,
+    "published_at": "2026-12-04T08:50:43.000Z"
+  },
+  {
+    "headline": "T. Rowe Price raises $880M for late-stage startups",
+    "summary": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+    "image_url": null,
+    "published_at": "2026-12-04T00:38:56.000Z"
+  },
+  {
+    "headline": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+    "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+    "image_url": null,
+    "published_at": "2026-12-04T00:35:52.000Z"
+  },
+  {
+    "headline": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+    "summary": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+    "image_url": null,
+    "published_at": "2026-12-04T00:14:12.000Z"
+  },
+  {
+    "headline": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+    "summary": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion elephant in the room: a potential merger with SpaceX. The reason they avoided the topic was clear fro…",
+    "publisher": "The Verge",
+    "url": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+    "image_url": null,
+    "published_at": "2026-12-04T00:06:25.000Z"
+  },
+  {
+    "headline": "Inference startup Baseten raises $3B at $30B valuation",
+    "summary": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+    "image_url": null,
+    "published_at": "2026-12-03T23:49:46.000Z"
+  },
+  {
+    "headline": "Silicon Valley, is this your king?",
+    "summary": "This guy is a genius? Him? | Bloomberg via Getty Images You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had negotiated supply chain deals no one else possibly co…",
+    "publisher": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+    "image_url": null,
+    "published_at": "2026-12-03T23:15:00.000Z"
+  },
+  {
+    "headline": "Rumors of the encryption AI apocalypse keep coming",
+    "summary": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption standards are needed \"as soon as possible,\" declared a group of some of the world's most powerful tech com…",
+    "publisher": "The Verge",
+    "url": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+    "image_url": null,
+    "published_at": "2026-12-03T22:59:14.000Z"
+  },
+  {
+    "headline": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+    "summary": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+    "image_url": null,
+    "published_at": "2026-12-03T22:46:02.000Z"
+  },
+  {
+    "headline": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+    "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+    "image_url": null,
+    "published_at": "2026-12-03T22:22:38.000Z"
+  },
+  {
+    "headline": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+    "summary": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+    "image_url": null,
+    "published_at": "2026-12-03T22:10:01.000Z"
+  },
+  {
+    "headline": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
+    "summary": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robyn Denholm said.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+    "image_url": null,
+    "published_at": "2026-12-03T21:58:21.000Z"
+  },
+  {
+    "headline": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+    "summary": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+    "image_url": null,
+    "published_at": "2026-12-03T21:43:28.000Z"
+  },
+  {
+    "headline": "The most important indicator in AI hasn’t turned red yet",
+    "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+    "image_url": null,
+    "published_at": "2026-12-03T19:59:55.000Z"
+  },
+  {
+    "headline": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+    "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+    "image_url": null,
+    "published_at": "2026-12-03T19:52:11.000Z"
+  },
+  {
+    "headline": "YouTube TV’s base plan price is increasing by $7",
+    "summary": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+    "image_url": null,
+    "published_at": "2026-12-03T19:10:41.000Z"
+  },
+  {
+    "headline": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+    "summary": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+    "image_url": null,
+    "published_at": "2026-12-03T19:02:41.000Z"
+  },
+  {
+    "headline": "Google’s newest app is a collaborative game builder, Pillowfort",
+    "summary": "Pillowfort will be available to users aged 18 and above at launch.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+    "image_url": null,
+    "published_at": "2026-12-03T18:00:00.000Z"
+  },
+  {
+    "headline": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+    "summary": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+    "image_url": null,
+    "published_at": "2026-12-03T17:40:44.000Z"
+  },
+  {
+    "headline": "‘The board did not ask me to leave,’ Jensen Huang says",
+    "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company's code of conduct when he had an affair with a senior employee.",
+    "publisher": "TechCrunch",
+    "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+    "image_url": null,
+    "published_at": "2026-12-03T17:36:34.000Z"
+  },
+  {
     "headline": "The best Black Friday deals on smart home gear",
     "summary": "The Govee Table Lamp 2 is a smart light with a built-in JBL speaker and a battery. | Photo by Jennifer Pattison Tuohy / The Verge I’ve spent my post-turkey haze powering through reams of deals on smart home gadgets to find the best discounts on some of my favorite products. Smart home is often one of the best categorie…",
     "publisher": "The Verge",
@@ -1358,245 +1598,5 @@
     "url": "https://www.theverge.com/games/1025415/the-legend-of-zelda-ocarina-of-time-review-nintendo-switch-2",
     "image_url": null,
     "published_at": "2026-11-04T11:00:00.000Z"
-  },
-  {
-    "headline": "India’s EloElo nabs $80M from NBCUniversal to bet on the country’s rising microdrama market",
-    "summary": "More than 118 million users watch microdramas every month as the serialized format has taken off in India. EloElo's Story TV is one of the top apps for microdramas, with over 33 million active users, according to analysts.",
-    "publisher": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/03/indias-eloelo-nabs-80m-from-nbc-universal-to-bet-on-the-countrys-rising-microdrama-market/",
-    "image_url": null,
-    "published_at": "2026-11-04T04:45:00.000Z"
-  },
-  {
-    "headline": "AMD rides data center riches to &#8216;largest and most profitable&#8217; quarter in history",
-    "summary": "AMD CEO Lisa Su said in the company's quarterly earnings call on Tuesday that Q3 2026 was \"was the largest and most profitable in our history.\" AMD reported a record $13.4 billion in quarterly revenue, and it's predicting it will hit another record high next quarter of $17 billion. The company's data center business is…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/tech/1026148/amd-earnings-q3-2026-data-center-pc",
-    "image_url": null,
-    "published_at": "2026-11-04T01:15:34.000Z"
-  },
-  {
-    "headline": "All the news about The Legend of Zelda: Ocarina of Time remake",
-    "summary": "Ahead of the release of Rockstar Games’ Grand Theft Auto VI, Nintendo is launching its own fall juggernaut: a Switch 2 remake of The Legend of Zelda: Ocarina of Time. The remake, which is releasing 28 years after the launch of the original version on Nintendo 64, has a much more realistic visual style and some modern i…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/games/1026112/the-legend-of-zelda-ocarina-of-time-remake-nintendo-switch-2-news",
-    "image_url": null,
-    "published_at": "2026-11-04T01:02:53.000Z"
-  },
-  {
-    "headline": "The biggest modding site in PC gaming is taking a stance on AI",
-    "summary": "The PC gaming mods repository Nexus Mods is making disclosures about AI mandatory for uploads of new mods, meaning that mod authors will have to declare \"whether AI has been used in their work,\" the site announced today as part of a big post about AI-generated content on the platform. \"One of the most consistent concer…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/games/1026085/nexus-mods-ai-disclosures",
-    "image_url": null,
-    "published_at": "2026-11-04T00:42:10.000Z"
-  },
-  {
-    "headline": "Please stop asking me when the AI bubble will pop",
-    "summary": "Emmanuel Roman, chief executive officer of Pacific Investment Management Co. (Pimco), during the Global Financial Leaders' Investment Summit in Hong Kong, China, on Tuesday, Nov. 3, 2026. | Bloomberg via Getty Images People, including on this staff, keep asking me with varying degrees of excitement or trepidation when…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/ai-artificial-intelligence/1025826/ai-bubble-pimco-apollo-bonds",
-    "image_url": null,
-    "published_at": "2026-11-03T23:37:45.000Z"
-  },
-  {
-    "headline": "Canva is announcing changes and layoffs affecting 22 percent of its staff",
-    "summary": "Canva is making significant changes affecting 1,271 people, which is 22 percent of its staff, co-founder and CEO Melanie Perkins announced today. \"For some people, this will mean changes to their roles or being asked to relocate to centralised hubs,\" says Perkins. \"Sadly, it will also mean saying goodbye to teammates a…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/tech/1025971/canva-changes-layoffs",
-    "image_url": null,
-    "published_at": "2026-11-03T22:59:36.000Z"
-  },
-  {
-    "headline": "Anthropic is working on a system to prove AI models’ identity",
-    "summary": "Called FlashProve, the system would let anyone check that an AI response really came from the model it claims to be from.",
-    "publisher": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/03/anthropic-is-working-on-a-system-to-prove-ai-models-identity/",
-    "image_url": null,
-    "published_at": "2026-11-03T22:41:03.000Z"
-  },
-  {
-    "headline": "Sonos adds new Presets and prepares for the 27voice AI beta",
-    "summary": "Sonos is rolling out a big app update that includes new Presets and early access to its AI voice assistant. You can create a preset to play music at a specific volume in a certain room, which will appear directly on the homescreen so you can quickly start playback. If you're in the US, you can also sign up for a spot o…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/tech/1025903/sonos-presets-27voice-ai-early-access",
-    "image_url": null,
-    "published_at": "2026-11-03T22:20:50.000Z"
-  },
-  {
-    "headline": "Data centers are turning to old jet engines as the wait for power grows",
-    "summary": "The years-long wait for access to the grid and new turbines is causing data center builders to turn to an unusual, less-efficient and less environmentally friendly solution: once-discarded jet engines.",
-    "publisher": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/03/data-centers-are-turning-to-old-jet-engines-as-the-wait-for-power-grows/",
-    "image_url": null,
-    "published_at": "2026-11-03T22:19:53.000Z"
-  },
-  {
-    "headline": "Valve is making changes to deal with a ‘significant increase’ in Steam game submissions",
-    "summary": "In a new post today, Valve acknowledged that it's seen \"a significant increase in submissions for store and page review in recent months\" and says it's \"running a little behind\" by taking \"up to 12 business days\" for reviews instead of the typical 3-5 days. Indie developers have recently expressed frustrations over len…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/games/1025722/valve-steam-game-increase-submissions",
-    "image_url": null,
-    "published_at": "2026-11-03T22:15:33.000Z"
-  },
-  {
-    "headline": "Binance says hackers used fake job interviews and an internal AI tool to pull off the $6.3 billion heist",
-    "summary": "The largest crypto theft to date was pulled off by combining some well-known hacking techniques over the course of a few months, according to Binance. A postmortem from the company says the process started in June with one developer downloading a tampered installer apparently spread by a malicious Google ad, exposing d…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/news/1025576/binance-cyrpto-theft-explained",
-    "image_url": null,
-    "published_at": "2026-11-03T22:04:02.000Z"
-  },
-  {
-    "headline": "Ted Schlein’s Ballistic Ventures seeks $490M for new funds amid AI-driven cybersecurity boom",
-    "summary": "Cybersecurity-focused Ballistic Ventures is seeking to raise $360 million for a new flagship fund and another $130 million for a separate investment vehicle.",
-    "publisher": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/03/ted-schleins-ballistic-ventures-seeks-490m-for-new-funds-amid-ai-driven-cybersecurity-boom/",
-    "image_url": null,
-    "published_at": "2026-11-03T21:43:08.000Z"
-  },
-  {
-    "headline": "Here’s what it’s like to use Audio Intelligence on the Apple Watch",
-    "summary": "Siri can still make mistakes in transcripts. | Photo by Victoria Song / The Verge It's impossible to paint a full picture of what Audio Intelligence on the Apple Watch Series 12 and Ultra 4 will be right now. The watchOS 27.3 developer beta just dropped earlier this afternoon, and these features are meant to be lived w…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/tech/1025835/audio-intelligence-live-rewind-siri-recap-apple-watch",
-    "image_url": null,
-    "published_at": "2026-11-03T21:21:04.000Z"
-  },
-  {
-    "headline": "Hiding inside Palantir’s skyrocketing quarter is a foreboding signal",
-    "summary": "Palantir's U.S. commercial revenue surpassed U.S. government revenue for the first time ever.",
-    "publisher": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/03/hiding-inside-palantirs-skyrocketing-quarter-is-a-foreboding-signal/",
-    "image_url": null,
-    "published_at": "2026-11-03T21:05:55.000Z"
-  },
-  {
-    "headline": "Those Jeff Bezos hair transplant photos are very fake",
-    "summary": "These edits of Jason Statham (left) and Jeff Bezos are a bit jarring, but that’s sort of the point. | Image: The Verge Amazon founder Jeff Bezos and actor Jason Statham have a distinctive feature in common: They're both famously bald, and that definitely hasn't changed in the last few days. However, there are some imag…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/tech/1025745/fake-jeff-bezos-hair-replacement-photos-debunk",
-    "image_url": null,
-    "published_at": "2026-11-03T21:01:07.000Z"
-  },
-  {
-    "headline": "Orbital Matter 3D-printed the first rigid beam in the vacuum of space",
-    "summary": "An in-space construction first could be an enabler for the space data centers of the future.",
-    "publisher": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/03/orbital-matter-3d-printed-the-first-rigid-beam-in-the-vacuum-of-space/",
-    "image_url": null,
-    "published_at": "2026-11-03T20:57:17.000Z"
-  },
-  {
-    "headline": "The Pixel Buds Pro 2 have returned to their lowest price to date",
-    "summary": "Android owners looking for an earbud upgrade are in luck. The Google Pixel Buds Pro 2 are back down to $169 at Amazon, Best Buy, and the Google Store, matching the lowest price we’ve seen. Google’s site claims the deal will last until 11:59PM PT on November 8th, and other retailers will likely follow suit. Some colors…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/gadgets/1025466/google-pixel-buds-pro-2-borderlands-goty-nintendo-switch-deal-sale",
-    "image_url": null,
-    "published_at": "2026-11-03T20:29:26.000Z"
-  },
-  {
-    "headline": "iPhone 18 rumors suggest a bigger battery, higher price next year",
-    "summary": "The iPhone 17’s successor might cost more. | Photo: Amelia Holowaty Krales / The Verge After Apple raised iPhone prices earlier this year, a new rumor claims it plans to launch the base iPhone 18 with a higher price, too. A Weibo post from leaker Digital Chat Station, spotted by 9to5Mac, says the base iPhone 18 is gett…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/tech/1025748/apple-iphone-18-rumors-price-hike-battery",
-    "image_url": null,
-    "published_at": "2026-11-03T20:16:54.000Z"
-  },
-  {
-    "headline": "Apple starts giving Siri AI access to third-party apps",
-    "summary": "Apple will now let Siri AI perform actions across third-party apps. As part of the iOS 27.3 update rolling out on Tuesday, Apple announced developers can now integrate Siri AI's new features in \"all apps,\" allowing the voice assistant to draw on a user's personal context, process natural language prompts, and use on-sc…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/tech/1025694/apple-siri-ai-third-party-apps",
-    "image_url": null,
-    "published_at": "2026-11-03T20:16:17.000Z"
-  },
-  {
-    "headline": "Researchers warned of North Korean hacking tactics years before record $6.3B Binance heist",
-    "summary": "Cybersecurity experts have long warned of the persistent and patient threat from North Korea's long-running hacks. The world's largest crypto exchange was still caught off-guard.",
-    "publisher": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/03/researchers-warned-of-north-korean-hacking-tactics-years-before-record-6-3b-binance-heist/",
-    "image_url": null,
-    "published_at": "2026-11-03T19:45:48.000Z"
-  },
-  {
-    "headline": "AI inference startup Fal doubles its valuation to $16B as demand surges",
-    "summary": "The five-year-old startup raised a $1.3 billion round led by Bessemer.",
-    "publisher": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/03/ai-inference-startup-fal-doubles-its-valuation-to-16b-as-demand-surges/",
-    "image_url": null,
-    "published_at": "2026-11-03T19:34:43.000Z"
-  },
-  {
-    "headline": "Reddit tests ads in search results as traffic declines and growth concerns mount",
-    "summary": "The new ad placements could help Reddit squeeze more revenue from existing users as Google's AI search changes how people discover its content.",
-    "publisher": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/03/reddit-tests-ads-in-search-results-as-traffic-declines-and-growth-concerns-mount/",
-    "image_url": null,
-    "published_at": "2026-11-03T19:24:37.000Z"
-  },
-  {
-    "headline": "Ten years later, ‘Pokémon Go to the polls’ still haunts the internet",
-    "summary": "Hillary Clinton's 2016 political gaffe has become an irony-shrouded rallying cry for jaded young voters who still dare to hope for change.",
-    "publisher": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/03/ten-years-later-pokemon-go-to-the-polls-still-haunts-the-internet/",
-    "image_url": null,
-    "published_at": "2026-11-03T19:04:52.000Z"
-  },
-  {
-    "headline": "Ferrari’s controversial Luce EV is sold out for 2027",
-    "summary": "The Luce, Ferrari's first electric car and one of its most polarizing models, is \"fully allocated\" through 2027, according to CEO Benedetto Vigna.",
-    "publisher": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/03/ferraris-controversial-luce-ev-is-sold-out-for-2027/",
-    "image_url": null,
-    "published_at": "2026-11-03T18:51:33.000Z"
-  },
-  {
-    "headline": "Netflix’s new AI Discover tab helps you find something to watch based on your mood",
-    "summary": "The first experimental feature under the tab will allow users to get recommendations based on what they're currently in the mood for.",
-    "publisher": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/03/netflixs-new-ai-discover-tab-helps-you-find-something-to-watch-based-on-your-mood/",
-    "image_url": null,
-    "published_at": "2026-11-03T18:42:16.000Z"
-  },
-  {
-    "headline": "Netflix will show you themed recommendations through a new ‘AI Discover’ tab",
-    "summary": "Netflix's TV app is getting a new \"AI Discover\" tab where the company will show experimental, AI-powered features to help you find new shows and movies to watch. The first of these experiments surfaces content based around themes, like \"Something Light,\" \"Family Movie Night,\" or \"Quick Watches.\" When you pick a theme,…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/streaming/1025029/netflix-ai-discover-recommendations",
-    "image_url": null,
-    "published_at": "2026-11-03T18:00:00.000Z"
-  },
-  {
-    "headline": "CrowdStrike to shell out nearly $500M for 2 AI security startups as the market for securing agents takes off",
-    "summary": "CrowdStrike said it will buy Fiddler AI, which makes AI agent observability software, and Dreadnode, which helps companies automate AI security testing.",
-    "publisher": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/03/crowdstrike-to-shell-out-nearly-500m-for-2-ai-security-startups-as-the-market-for-securing-agents-takes-off/",
-    "image_url": null,
-    "published_at": "2026-11-03T17:56:52.000Z"
-  },
-  {
-    "headline": "Moft’s new origami case adds a kickstand and grip to the iPhone Duo",
-    "summary": "Originally released in early 2025 as an accessory for the iPad, Moft has redesigned its Dynamic Folio as a case for the iPhone Duo that does more than just protect Apple's folding phone. You can use it to prop the Duo up at several different angles for hands-free use, or reconfigure the Dynamic Folio's origami-like scr…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/tech/1025364/moft-dynamic-folio-case-stand-grip-apple-iphone-duo",
-    "image_url": null,
-    "published_at": "2026-11-03T17:27:52.000Z"
-  },
-  {
-    "headline": "The Xbox Nano has a hidden cloud secret",
-    "summary": "Microsoft is about to launch its new Xbox Nano controller tomorrow, and the tiny device has a little secret. The Nano can connect directly to Xbox Cloud Gaming over Wi-Fi to improve latency. It's a feature Microsoft hasn't officially announced yet, but one I've been anticipating since the Xbox Nano leaked earlier this…",
-    "publisher": "The Verge",
-    "url": "https://www.theverge.com/games/1025430/xbox-nano-controller-direct-cloud-wifi-connectivity",
-    "image_url": null,
-    "published_at": "2026-11-03T17:16:04.000Z"
-  },
-  {
-    "headline": "Anthropic is still grappling with the economics of compute",
-    "summary": "At a moment when Anthropic's compute margins should be getting better, they’re getting worse.",
-    "publisher": "TechCrunch",
-    "url": "https://techcrunch.com/2026/11/03/anthropic-is-still-grappling-with-the-economics-of-compute/",
-    "image_url": null,
-    "published_at": "2026-11-03T17:07:01.000Z"
   }
 ]

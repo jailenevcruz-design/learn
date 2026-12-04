@@ -1,5 +1,501 @@
 [
   {
+    "headline": "Scientists discover a hidden bone-building switch that could fight osteoporosis",
+    "summary": "Scientists have discovered a molecular switch that helps build stronger bones while preventing their breakdown, offering a promising new approach to treating osteoporosis. An experimental compound that activates this switch strengthened bones in mice and has previously been shown to boost muscle strength.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202040430.htm",
+    "image_url": null,
+    "published_at": "2026-12-04T07:36:17.000Z"
+  },
+  {
+    "headline": "This ancient herbal remedy could make it easier to drink less alcohol",
+    "summary": "An herbal remedy used for centuries in traditional East Asian medicine could offer a surprisingly effective way to help people cut back on binge drinking. In a study of 120 adults with alcohol use disorder, UC San Francisco researchers found that taking a standardized kudzu extract before anticipated heavy drinking sig…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130004228.htm",
+    "image_url": null,
+    "published_at": "2026-12-04T07:33:12.000Z"
+  },
+  {
+    "headline": "Scientists discover an overlooked protein that may play a key role in Alzheimer’s",
+    "summary": "Scientists have uncovered a potentially important new player in Alzheimer’s disease, a protein called meprin-β that may be linked to the buildup of harmful beta-amyloid in the brain. Researchers found elevated levels of the protein’s active form in the brains and cerebrospinal fluid of people with Alzheimer’s, with bra…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193135.htm",
+    "image_url": null,
+    "published_at": "2026-12-04T07:07:52.000Z"
+  },
+  {
+    "headline": "Two gorillas form an ingenious “living ladder” to outsmart an electric fence",
+    "summary": "Two female gorillas have surprised researchers by repeatedly forming a “living ladder” to reach food that neither could access alone. One willingly positions herself as a platform while the other climbs onto her back to reach overhead branches. Remarkably, the gorillas rarely display close social bonds and do not alway…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130075010.htm",
+    "image_url": null,
+    "published_at": "2026-12-04T04:21:49.000Z"
+  },
+  {
+    "headline": "Scientists discover a hidden brain circuit that makes exercise more effective",
+    "summary": "New research suggests that the brain may be the hidden engine behind the body's ability to build endurance through exercise. Scientists discovered that activating a specific brain circuit enhanced the benefits of physical training, while silencing it prevented further endurance gains.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061039.htm",
+    "image_url": null,
+    "published_at": "2026-12-04T03:19:50.000Z"
+  },
+  {
+    "headline": "Eagles hunting human-sized baboons could rewrite the story of our evolution",
+    "summary": "Researchers have discovered that eagles prey on adult baboons large enough to rival some of our early human ancestors, overturning long-held assumptions about primate predators. The findings suggest that deadly threats from above may have helped shape the evolution of human cooperation and communication.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202080908.htm",
+    "image_url": null,
+    "published_at": "2026-12-03T19:37:21.000Z"
+  },
+  {
+    "headline": "Massive study of 1.1 million people reveals how DNA helps shape your personality",
+    "summary": "A massive genetic study involving up to 1.1 million people has uncovered more than 1,000 genetic variants linked to human personality. Researchers found that these genetic influences are reflected not only in how people see themselves but also in how others perceive them. However, the identified variants explain only a…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061052.htm",
+    "image_url": null,
+    "published_at": "2026-12-03T14:58:39.000Z"
+  },
+  {
+    "headline": "A nutrient found in red meat and fitness supplements may fuel inflammation",
+    "summary": "Yale researchers have discovered that L-carnitine, a nutrient abundant in red meat and popular fitness supplements, can unexpectedly amplify inflammation. In mice experiencing sepsis-like inflammation, the molecule activated an immune alarm system that worsened outcomes and increased mortality. The discovery could open…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130004239.htm",
+    "image_url": null,
+    "published_at": "2026-12-03T10:50:49.000Z"
+  },
+  {
+    "headline": "This popular fermented food could help flush nanoplastics from your body",
+    "summary": "A beneficial bacterium isolated from kimchi may offer an unexpected way to help the body eliminate nanoplastics. The bacterium demonstrated a remarkable ability to capture tiny plastic particles, even under conditions resembling the human intestine. Mice given the probiotic excreted more than twice as many nanoplastics…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202040834.htm",
+    "image_url": null,
+    "published_at": "2026-12-03T10:34:09.000Z"
+  },
+  {
+    "headline": "Just 20 minutes of exercise triggers a burst of brain waves linked to memory",
+    "summary": "A single 20-minute workout can trigger a surge of activity in brain networks involved in learning and memory. Using implanted electrodes, scientists directly observed exercise-induced bursts of brain waves traveling from the hippocampus to other regions associated with cognitive function. The discovery offers an unprec…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061037.htm",
+    "image_url": null,
+    "published_at": "2026-12-03T10:22:30.000Z"
+  },
+  {
+    "headline": "Scientists may have finally solved a 50-year-old mystery about nitrogen",
+    "summary": "Researchers have uncovered compelling evidence that could resolve a decades-old mystery about the crystal structure of solid nitrogen. The discovery supports a long-standing theoretical prediction and sheds new light on the surprising behavior of matter under extreme conditions.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129014730.htm",
+    "image_url": null,
+    "published_at": "2026-12-03T10:12:00.000Z"
+  },
+  {
+    "headline": "Astronomers discover a triple-star system that should not exist just 28 light-years away",
+    "summary": "Astronomers hunting for exoplanets have discovered a bizarre triple-star system just 28 light-years from Earth that seemingly should not exist. The system contains two dead stars and a red dwarf that somehow survived the dramatic transformation of its closest stellar companion. Its unexpected orbital arrangement challe…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130075004.htm",
+    "image_url": null,
+    "published_at": "2026-12-03T09:34:08.000Z"
+  },
+  {
+    "headline": "This tiny Italian village may hold the secrets to living to 100",
+    "summary": "A picturesque Sardinian village could be home to one of the longest-lived female populations on Earth. Researchers estimate that 13.8% of women in Bolotana who reach age 70 will live to 100, compared with just 3.6% in the United States. Extensive historical records provide strong evidence of the community’s exceptional…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061056.htm",
+    "image_url": null,
+    "published_at": "2026-12-03T09:07:30.000Z"
+  },
+  {
+    "headline": "Lab-grown human embryo models have a surprising problem",
+    "summary": "Researchers have created a detailed molecular map of early human development, revealing surprising differences between lab-grown embryo models and real human embryos. The breakthrough could help scientists develop more accurate models and unlock long-standing mysteries surrounding fertility, pregnancy, and the earliest…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193133.htm",
+    "image_url": null,
+    "published_at": "2026-12-03T08:18:01.000Z"
+  },
+  {
+    "headline": "Popular brain-boosting supplement ingredient linked to shorter lifespan in men",
+    "summary": "Higher levels of tyrosine, an amino acid found in protein-rich foods and popular brain-boosting supplements, may shorten men's lifespan by nearly one year. The surprising absence of a similar effect in women points to an overlooked biological difference in how men and women age.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130220504.htm",
+    "image_url": null,
+    "published_at": "2026-12-03T05:41:43.000Z"
+  },
+  {
+    "headline": "Heart stents may not prevent heart attacks or help patients live longer",
+    "summary": "Researchers following nearly 1,000 heart disease patients for up to 25 years uncovered a surprising finding: opening blocked arteries did not significantly reduce the risk of heart attack or death compared with medical therapy alone. The results challenge common assumptions about the long-term benefits of stents for pa…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014252.htm",
+    "image_url": null,
+    "published_at": "2026-12-03T03:57:17.000Z"
+  },
+  {
+    "headline": "Oxford scientists discover a material that breaks a fundamental rule of solar energy",
+    "summary": "Scientists have discovered an unusual semiconductor that strongly absorbs sunlight while reducing the rate of electrical charge loss by approximately 75% compared with conventional materials with similar light absorption. The breakthrough challenges a fundamental limitation of solar energy and could unlock a new genera…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202080901.htm",
+    "image_url": null,
+    "published_at": "2026-12-03T03:23:42.000Z"
+  },
+  {
+    "headline": "Galileo may have built a remarkable telescope that history forgot",
+    "summary": "A forgotten 1666 manuscript may reveal a previously unknown technological achievement by Galileo Galilei. A researcher discovered detailed descriptions and drawings of a four-lens telescope explicitly attributed to the famous scientist. If confirmed, the finding would push back the known history of four-lens telescopes…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061051.htm",
+    "image_url": null,
+    "published_at": "2026-12-03T01:50:52.000Z"
+  },
+  {
+    "headline": "Low vitamin D levels may be costing you sleep every night",
+    "summary": "New research suggests that vitamin D may play an important role in how well we sleep as we age. In a study of 460 adults, those with the highest vitamin D levels slept nearly 20 minutes longer each night and experienced shorter periods of nighttime wakefulness. Vitamin D deficiency, meanwhile, was associated with about…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061054.htm",
+    "image_url": null,
+    "published_at": "2026-12-03T00:43:46.000Z"
+  },
+  {
+    "headline": "The Milky Way appears to stare back at Earth in a stunning cosmic illusion",
+    "summary": "A spectacular photograph taken in Brazil captures the Milky Way forming what appears to be a giant cosmic eye. Colorful nebulae and dark dust lanes illuminate the sky above a landscape of white sand dunes and dark lagoons. Clever framing and wide-angle photography create the extraordinary illusion of an eye that is hal…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061045.htm",
+    "image_url": null,
+    "published_at": "2026-12-02T12:58:22.000Z"
+  },
+  {
+    "headline": "NASA’s Europa Clipper is about to slingshot past Earth on its way to a hidden alien ocean",
+    "summary": "NASA’s Europa Clipper is preparing for a high-speed flyby of Earth that will slingshot it toward Jupiter and one of the solar system’s most promising potentially habitable moons. The maneuver will conserve fuel while giving scientists a rare opportunity to test and calibrate all nine of the spacecraft’s scientific inst…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061048.htm",
+    "image_url": null,
+    "published_at": "2026-12-02T12:40:02.000Z"
+  },
+  {
+    "headline": "AI reveals why deadly brain cancer may be so difficult to stop",
+    "summary": "A new AI-powered technology reveals how aggressive brain cancer cells change their shape and movement as they invade healthy tissue and respond to treatment. The findings could help scientists develop more effective ways to stop glioblastoma from spreading and returning.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129014723.htm",
+    "image_url": null,
+    "published_at": "2026-12-02T12:25:20.000Z"
+  },
+  {
+    "headline": "Ultra-processed foods may change your brain in just two weeks",
+    "summary": "Just two weeks of eating ultraprocessed foods may alter how young adults’ brains respond to rewarding foods. Researchers found changes in a brain region involved in reward and self-control among participants aged 18 to 21, who also ate more even when they weren't hungry. These effects were not observed in slightly olde…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
+    "image_url": null,
+    "published_at": "2026-12-02T12:13:08.000Z"
+  },
+  {
+    "headline": "Yale scientists develop brain-computer interface that lets you play video games with your mind",
+    "summary": "Yale researchers have developed a technology that lets people control video games with their minds in less than an hour of training. The breakthrough works by tapping into the brain’s natural activity patterns, dramatically accelerating learning compared with approaches that work against them. Scientists also discovere…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193140.htm",
+    "image_url": null,
+    "published_at": "2026-12-02T11:57:59.000Z"
+  },
+  {
+    "headline": "Earth’s soil is worth $325 trillion, but we’re treating it like dirt",
+    "summary": "Earth’s soil is a vast, interconnected planetary system worth an estimated $325 trillion, yet it lacks the international protections given to the oceans and atmosphere. Scientists are pushing for a landmark global treaty to protect this overlooked resource as widespread degradation threatens ecosystems, food security,…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129014718.htm",
+    "image_url": null,
+    "published_at": "2026-12-02T11:24:43.000Z"
+  },
+  {
+    "headline": "A common vitamin could help fight fatty liver disease at its roots",
+    "summary": "Researchers have identified a hidden genetic driver of fatty liver disease and discovered that a familiar vitamin may help counteract it. A small RNA molecule called miR-93 disrupts healthy liver metabolism, triggering fat accumulation, inflammation, and scarring. After screening 150 FDA-approved drugs, scientists foun…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130220647.htm",
+    "image_url": null,
+    "published_at": "2026-12-02T10:58:12.000Z"
+  },
+  {
+    "headline": "Popular artificial sweetener contains a chemical that can break apart human DNA",
+    "summary": "A chemical found in the popular artificial sweetener sucralose and produced during its digestion can damage DNA in human cells, laboratory experiments reveal. Researchers also uncovered concerning effects on gut health and gene activity, raising fresh questions about the sweetener’s safety.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261202040211.htm",
+    "image_url": null,
+    "published_at": "2026-12-02T09:02:11.000Z"
+  },
+  {
+    "headline": "NASA captures a restless Russian volcano rising above a sea of clouds",
+    "summary": "A break in the clouds gave NASA’s Landsat 9 satellite a remarkable view of Russia’s highly active Shivelyuch volcano and its enormous summit caldera. The volcano’s unstable lava domes can unleash scorching avalanches of ash and rock, while powerful eruptions can disrupt air travel thousands of miles away.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129061042.htm",
+    "image_url": null,
+    "published_at": "2026-12-02T04:37:55.000Z"
+  },
+  {
+    "headline": "This common treatment for achilles tendon pain is no better than a placebo",
+    "summary": "A new clinical trial suggests that popular injections for persistent Achilles tendon pain may offer far less benefit than previously hoped. Researchers found no meaningful improvement in pain or disability compared with a placebo treatment after one year. Although corticosteroid injections provided some short-term reli…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193131.htm",
+    "image_url": null,
+    "published_at": "2026-12-02T03:55:12.000Z"
+  },
+  {
+    "headline": "Scientists grow potatoes in simulated Moon soil with remarkable results",
+    "summary": "Future astronauts could grow their own potatoes on the Moon using little more than lunar soil and recycled organic waste. NASA-funded researchers discovered that adding 30% vermicompost to simulated lunar soil allowed potatoes to grow just as successfully as those cultivated in Earth soil. The potatoes maintained their…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/12/261201005903.htm",
+    "image_url": null,
+    "published_at": "2026-12-02T03:25:23.000Z"
+  },
+  {
+    "headline": "Scientists create an “invisibility cloak” that could transform diabetes treatment",
+    "summary": "Scientists have developed an ultrathin “invisibility cloak” inspired by human egg cells that protects transplanted insulin-producing cells from immune attacks. The technology kept most treated diabetic mice diabetes-free for over 100 days without continuous immunosuppression, offering a promising new direction for diab…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014310.htm",
+    "image_url": null,
+    "published_at": "2026-12-02T02:02:51.000Z"
+  },
+  {
+    "headline": "A hidden cost of weight-loss drugs may have a surprisingly simple solution",
+    "summary": "Combining the popular weight-loss drug tirzepatide with resistance training can significantly reduce lean tissue loss while actually increasing muscle strength. The landmark study suggests that lifting weights could be key to unlocking healthier, more functional weight loss.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193128.htm",
+    "image_url": null,
+    "published_at": "2026-12-02T00:31:53.000Z"
+  },
+  {
+    "headline": "A star exploded nearly 850 years ago but somehow survived",
+    "summary": "Astronomers have captured the most detailed view yet of a mysterious supernova remnant created by a stellar explosion witnessed in 1181. Its spectacular, firework-like streaks are actually chains of enormous gas knots resembling pearls on a string, each spanning several times the width of our solar system’s planetary r…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130004243.htm",
+    "image_url": null,
+    "published_at": "2026-12-01T13:26:31.000Z"
+  },
+  {
+    "headline": "New drug burns fat even on a diet packed with fat and sugar",
+    "summary": "Researchers have developed an experimental drug that keeps mice slim and healthy despite a lifelong diet rich in sugar and fat. The drug works by limiting magnesium transport into mitochondria, effectively releasing a hidden brake on metabolism and allowing cells to process fats and sugars more efficiently. The discove…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130230713.htm",
+    "image_url": null,
+    "published_at": "2026-12-01T12:56:20.000Z"
+  },
+  {
+    "headline": "A forgotten World War II invention inspires “super ice” that rivals concrete in strength",
+    "summary": "Researchers have transformed ordinary ice into a remarkably tough material that rivals concrete in compressive strength. By combining tiny plant-based crystals with a specially designed protein, scientists created a reinforced ice that is 10 times stronger and absorbs 70 times more energy before breaking. The material…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129014726.htm",
+    "image_url": null,
+    "published_at": "2026-12-01T12:42:15.000Z"
+  },
+  {
+    "headline": "A tiny electronic device that learns like the brain could transform AI",
+    "summary": "Researchers have developed brain-inspired electronic components that can process information, store memories, and adapt based on previous activity. The technology uses special oxide materials to mimic fundamental behaviors of neurons and synapses. A single nanoscale component can even perform three different electronic…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129014725.htm",
+    "image_url": null,
+    "published_at": "2026-12-01T12:25:47.000Z"
+  },
+  {
+    "headline": "Turmeric supplements may not relieve arthritis pain after all",
+    "summary": "Turmeric supplements may offer far less relief from knee osteoarthritis pain than previously believed, according to a new Cochrane review. Researchers also uncovered concerns about the trustworthiness of several clinical trials, raising questions about earlier claims of turmeric’s effectiveness.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129014715.htm",
+    "image_url": null,
+    "published_at": "2026-12-01T12:01:33.000Z"
+  },
+  {
+    "headline": "Why some keto diets fuel inflammation instead of fighting it",
+    "summary": "Not all ketogenic diets affect the body in the same way. Researchers discovered that certain saturated fats can trigger inflammation, while other types of fat tend to suppress it. The findings could resolve a longstanding mystery surrounding the conflicting health benefits and risks of ketogenic diets.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193110.htm",
+    "image_url": null,
+    "published_at": "2026-12-01T10:46:09.000Z"
+  },
+  {
+    "headline": "Scientists discover how Viagra may help stop cancer from spreading",
+    "summary": "Viagra may help prevent cancer from spreading by cutting off cancer cells’ access to cholesterol, a resource essential for forming new tumors in distant organs. Researchers also discovered that combining Viagra with statins may enhance this effect, with medical records revealing promising links to improved cancer survi…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130004245.htm",
+    "image_url": null,
+    "published_at": "2026-12-01T10:21:03.000Z"
+  },
+  {
+    "headline": "Massive study of 8.8 million people links ultra-processed foods to eight major health risks",
+    "summary": "A massive analysis involving more than 8.8 million people has uncovered troubling links between ultra-processed foods and eight major health outcomes, including cancer, heart disease, diabetes, and premature death. The more people consumed, the greater their health risks, with every additional 100 grams per day linked…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129014728.htm",
+    "image_url": null,
+    "published_at": "2026-12-01T04:32:25.000Z"
+  },
+  {
+    "headline": "Ancient skulls challenge decades of thinking about human evolution",
+    "summary": "An extensive analysis of ancient skulls suggests that the evolution of larger human brains and smaller faces was far less straightforward than scientists once believed. Random evolutionary changes, biological constraints, and cultural breakthroughs may have played a much greater role in shaping humanity.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129014721.htm",
+    "image_url": null,
+    "published_at": "2026-12-01T01:32:12.000Z"
+  },
+  {
+    "headline": "Revolutionary multi-organ chip reveals how cancer spreads through the human body",
+    "summary": "Scientists at Columbia University have developed a groundbreaking multi-organ chip that recreates how cancer spreads through the bloodstream and invades distant organs. Using miniature human bone and lung tissues connected by a simulated circulatory system, the researchers observed how breast cancer cells cross blood v…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193137.htm",
+    "image_url": null,
+    "published_at": "2026-12-01T00:56:43.000Z"
+  },
+  {
+    "headline": "Princeton scientists build a computer with living brain cells that could transform AI",
+    "summary": "Princeton scientists have fused tens of thousands of living brain cells with microscopic electronics to create a new kind of biological computing device. The innovative 3D system successfully learned to distinguish different patterns of electrical signals, demonstrating the computing potential of living neurons. The te…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193125.htm",
+    "image_url": null,
+    "published_at": "2026-12-01T00:06:49.000Z"
+  },
+  {
+    "headline": "Researchers use seabirds as spies to learn how many are being killed by fishing boats",
+    "summary": "Fishing vessels attract a lot of attention from seabirds looking for a meal. Such encounters can be fatal for the birds. researchers have revealed the level of risk by enlisting birds to eavesdrop.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/30/nx-s1-6053180/researchers-use-seabirds-as-spies-to-learn-how-many-are-being-killed-by-fishing-boats",
+    "image_url": null,
+    "published_at": "2026-11-30T23:33:13.000Z"
+  },
+  {
+    "headline": "One of the most widely used food additives may trigger gut inflammation",
+    "summary": "A common food additive found in countless everyday products may have a troubling effect on gut health. Scientists discovered that prolonged xanthan gum consumption in rats triggered colon inflammation, disrupted gut bacteria, and weakened the intestine’s protective barrier. The findings may help explain previous cases…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014312.htm",
+    "image_url": null,
+    "published_at": "2026-11-30T23:22:26.000Z"
+  },
+  {
+    "headline": "Anthropic has found a theoretical way to crack advanced encryption",
+    "summary": "Experts say the attack poses no immediate risk to the public. But it reveals a potential vulnerability that some worry could eventually be exploited.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption",
+    "image_url": null,
+    "published_at": "2026-11-30T20:10:35.000Z"
+  },
+  {
+    "headline": "This bullet-stopping metal foam could make cars dramatically safer",
+    "summary": "A lightweight metal foam could revolutionize automotive safety, with simulations showing reductions in crash severity of up to 94% compared with conventional designs. The material absorbs impact energy more effectively without adding weight and could also help protect electric vehicle batteries from damage and fire.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130004225.htm",
+    "image_url": null,
+    "published_at": "2026-11-30T12:45:40.000Z"
+  },
+  {
+    "headline": "Scientists challenge a Nobel Prize-winning theory of how we hear",
+    "summary": "New research challenges a Nobel Prize-winning understanding of hearing, revealing that low-frequency sounds trigger synchronized vibrations across distant regions of the inner ear. The discovery could transform scientists’ understanding of how we process sound and lead to significant improvements in cochlear implant te…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130004227.htm",
+    "image_url": null,
+    "published_at": "2026-11-30T12:34:53.000Z"
+  },
+  {
+    "headline": "600 years of collective happiness research points to one surprisingly simple secret",
+    "summary": "Drawing on 600 years of collective research, leading happiness scientists have identified strong personal relationships as one of the most powerful ingredients of a happy life. Their findings suggest that happiness can be cultivated through meaningful activities, gratitude, generosity, and conscious everyday choices.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130004241.htm",
+    "image_url": null,
+    "published_at": "2026-11-30T12:25:06.000Z"
+  },
+  {
+    "headline": "Vitamin B12 may be far more important for healthy aging than we thought",
+    "summary": "Scientists at Cornell University have uncovered previously unknown roles of vitamin B12 that could have significant implications for metabolism, muscle health, and aging. Their research reveals that B12 deficiency disrupts energy production in muscle cells, while supplementation improves this function in older mice. Ev…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130004236.htm",
+    "image_url": null,
+    "published_at": "2026-11-30T11:56:34.000Z"
+  },
+  {
+    "headline": "New pill lowers stubborn high blood pressure and may protect the kidneys",
+    "summary": "An experimental medication called baxdrostat may offer a powerful new way to tackle both stubborn high blood pressure and chronic kidney disease. In a 26-week trial, the drug significantly lowered blood pressure while reducing a key marker of kidney damage by 55% compared with a placebo. It works by suppressing a hormo…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130004232.htm",
+    "image_url": null,
+    "published_at": "2026-11-30T10:59:10.000Z"
+  },
+  {
+    "headline": "A single injection could help stop osteoarthritis in its tracks",
+    "summary": "Researchers have identified a powerful natural defender of cartilage that could open the door to new treatments for osteoarthritis. The protein, called SHP, prevents the activity of enzymes responsible for cartilage destruction, but its levels diminish as the disease advances. In animal experiments, a single gene thera…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261130004230.htm",
+    "image_url": null,
+    "published_at": "2026-11-30T10:26:24.000Z"
+  },
+  {
+    "headline": "Night owls face a 70% higher risk of early retirement due to poor health",
+    "summary": "Night owls may face a significantly higher risk of being forced into early retirement due to poor health. A 12-year Finnish study found that people who naturally preferred staying up late were 70% more likely to receive a disability pension than morning people. Researchers suspect that disruptions to the body's interna…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014308.htm",
+    "image_url": null,
+    "published_at": "2026-11-30T02:54:32.000Z"
+  },
+  {
+    "headline": "Scientists discover a microscopic “dragon ball” inside a mysterious deep-sea creature",
+    "summary": "A mysterious deep-sea creature has evolved a remarkable cellular structure that houses nutrient-producing bacteria, allowing it to survive in environments almost entirely devoid of oxygen. The discovery of this specialized organelle, nicknamed the “dragon ball,” could reveal new insights into the evolution of complex l…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014301.htm",
+    "image_url": null,
+    "published_at": "2026-11-30T02:03:01.000Z"
+  },
+  {
+    "headline": "Scientists discover something unexpected in 1,000-year-old melon seeds",
+    "summary": "Ancient melon seeds recovered from a medieval Chinese port reveal that melons grown centuries ago were likely far less sweet than modern varieties and originated in South Asia. Their jade-green flesh also hints at a remarkable connection between the evolution of crops and ancient Chinese artistic traditions.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014306.htm",
+    "image_url": null,
+    "published_at": "2026-11-30T01:02:24.000Z"
+  },
+  {
+    "headline": "This anti-aging supplement improved blood vessel function in just 60 minutes",
+    "summary": "A nutritional supplement targeting multiple mechanisms of aging improved blood vessel function, reduced arterial stiffness, and lowered blood pressure in a six-month clinical trial. Some improvements appeared within just one hour of the first dose, offering promising clues about how targeting the biology of aging could…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014303.htm",
+    "image_url": null,
+    "published_at": "2026-11-30T00:19:07.000Z"
+  },
+  {
+    "headline": "Early humans collected strange stones 500,000 years ago. Scientists may know why",
+    "summary": "Prehistoric humans may have collected colorful stones, fossils, and ancient tools as personal keepsakes as far back as 500,000 years ago. Scientists propose that this seemingly ordinary behavior helped shape the evolution of human memory, social relationships, and our sense of identity.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014244.htm",
+    "image_url": null,
+    "published_at": "2026-11-29T13:37:04.000Z"
+  },
+  {
+    "headline": "LSD and psilocybin leave surprisingly different marks on the brain",
+    "summary": "Psychedelic drugs may have far more distinct effects on the brain than scientists previously realized. Researchers from the University of Southern Denmark compared LSD, psilocybin, and 2C-B using brain scans in rats, discovering that each drug produced a unique pattern of brain activity, with differences still detectab…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261129014716.htm",
+    "image_url": null,
+    "published_at": "2026-11-29T09:13:43.000Z"
+  },
+  {
+    "headline": "Earth’s tectonic engine may have switched on 2.5 billion years ago",
+    "summary": "A mysterious chemical fingerprint hidden in ancient rocks has revealed a fundamental transformation in Earth’s geological history about 2.5 billion years ago. Scientists discovered that traces of the planet’s earliest crust abruptly disappeared from the geological record, signaling a dramatic change in how Earth’s surf…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128193114.htm",
+    "image_url": null,
+    "published_at": "2026-11-29T04:15:58.000Z"
+  },
+  {
+    "headline": "Scientists may have discovered the hidden root cause of allergies",
+    "summary": "Scientists are challenging decades of medical thinking with a surprising hypothesis that allergies may begin with an energy failure inside the body's protective barrier cells rather than an overactive immune system. When these cells cannot cope with environmental stresses, they may trigger the immune reactions associat…",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014255.htm",
+    "image_url": null,
+    "published_at": "2026-11-28T13:58:25.000Z"
+  },
+  {
+    "headline": "Yale scientists may have found a shortcut to the anti-aging benefits of eating less",
+    "summary": "Yale researchers have discovered that moderate calorie restriction reduces an immune protein linked to aging and chronic inflammation, apparently independently of weight loss. Blocking this protein could potentially mimic some of the benefits of eating less and help people stay healthier for longer.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128010416.htm",
+    "image_url": null,
+    "published_at": "2026-11-28T13:44:12.000Z"
+  },
+  {
+    "headline": "New once-daily pill slashes “bad” cholesterol by up to 65%",
+    "summary": "A newly approved once-daily pill can slash \"bad\" cholesterol by up to 65%, delivering the benefits of powerful injectable cholesterol-lowering drugs without the needles. With relatively few side effects, enlicitide could open up new treatment possibilities for people struggling to control their cholesterol.",
+    "publisher": "ScienceDaily",
+    "url": "https://www.sciencedaily.com/releases/2026/11/261128014259.htm",
+    "image_url": null,
+    "published_at": "2026-11-28T09:37:58.000Z"
+  },
+  {
     "headline": "The narwhal’s legendary “unicorn horn” holds a remarkable engineering secret",
     "summary": "The narwhal’s iconic spiral tusk, once prized in Europe as the horn of a mythical unicorn, conceals an extraordinary feat of natural engineering. Using advanced X-ray technology, an international team of scientists discovered that the tusk contains two intertwined microscopic spirals that twist in opposite directions.",
     "publisher": "ScienceDaily",
@@ -1102,501 +1598,5 @@
     "url": "https://www.sciencedaily.com/releases/2026/11/261102202829.htm",
     "image_url": null,
     "published_at": "2026-11-04T04:30:57.000Z"
-  },
-  {
-    "headline": "Scientists trick cancer cells into making the drugs that kill them",
-    "summary": "Scientists have developed a promising new cancer-fighting strategy that uses carbon monoxide naturally produced by tumor cells to manufacture powerful drugs inside the cancer cells themselves. Early laboratory experiments suggest the technique could selectively attack cancer while sparing healthy cells, potentially pav…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261101010552.htm",
-    "image_url": null,
-    "published_at": "2026-11-04T04:05:31.000Z"
-  },
-  {
-    "headline": "A hidden star is plowing through Betelgeuse’s atmosphere, new evidence suggests",
-    "summary": "Something mysterious is disturbing Betelgeuse, and astronomers believe they have identified the culprit: a hidden companion star called Siwarha. New radio observations reveal that the smaller star may be plowing through Betelgeuse’s enormous atmosphere, creating disturbances that subtly stretch and distort the red supe…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261103003149.htm",
-    "image_url": null,
-    "published_at": "2026-11-04T02:52:16.000Z"
-  },
-  {
-    "headline": "Kids who eat more ultra-processed foods show a troubling brain response",
-    "summary": "A new study suggests that ultra-processed foods may influence children's developing brains in ways that encourage weight gain. Researchers from USC studied 46 children ages 7 to 10 and found that those who ate more ultra-processed foods showed stronger activity in the brain's reward system when viewing tempting foods l…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261101010549.htm",
-    "image_url": null,
-    "published_at": "2026-11-04T01:00:13.000Z"
-  },
-  {
-    "headline": "The brain’s hidden fear mechanism may explain anxiety and PTSD",
-    "summary": "A surprising new discovery suggests that fear may cause the brain to blur the line between danger and safety rather than distinguish them more clearly. By observing brain activity in mice using augmented reality, scientists found that memories of threatening and harmless environments began to overlap, potentially allow…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261102202833.htm",
-    "image_url": null,
-    "published_at": "2026-11-03T13:03:02.000Z"
-  },
-  {
-    "headline": "A 50-year-old mystery of vanishing frogs reveals a hidden killer",
-    "summary": "A nearly 50-year-old mystery involving disappearing frogs in Brazil may finally be solved, with scientists uncovering evidence that a deadly fungus swept through the region and devastated vulnerable species. Remarkably, many frog populations have since rebounded, suggesting they developed greater tolerance to the disea…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261102202838.htm",
-    "image_url": null,
-    "published_at": "2026-11-03T12:51:53.000Z"
-  },
-  {
-    "headline": "Scientists discover a surprising clue to autism's origins hidden in the placenta",
-    "summary": "Scientists have uncovered an unexpected connection between inflammation during pregnancy, placental damage, and autism-like traits in male mice, while females appeared naturally protected. The discovery could help explain why autism is diagnosed more frequently in boys and reveal new opportunities for early interventio…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261102202824.htm",
-    "image_url": null,
-    "published_at": "2026-11-03T12:41:49.000Z"
-  },
-  {
-    "headline": "Scientists discover surprising heart benefits of eating avocado and mango every day",
-    "summary": "Eating an avocado and a cup of mango every day may provide surprising benefits for heart health, according to a new study involving adults with prediabetes. After just eight weeks, participants experienced significant improvements in blood vessel function and diastolic blood pressure, particularly among men. These bene…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261031221215.htm",
-    "image_url": null,
-    "published_at": "2026-11-03T12:27:14.000Z"
-  },
-  {
-    "headline": "Scientists identify two overlooked skills that predict reading success",
-    "summary": "A massive new study reveals that intelligence plays a surprisingly limited role in children's reading success, while visual processing showed no meaningful connection at all. Instead, the strongest predictors are sound recognition, vocabulary, and background knowledge, offering new clues about how to help struggling re…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261102202845.htm",
-    "image_url": null,
-    "published_at": "2026-11-03T12:15:18.000Z"
-  },
-  {
-    "headline": "All 5 genetic “letters” of DNA and RNA discovered in a 4.5-billion-year-old asteroid",
-    "summary": "Scientists have discovered all five essential nucleobases used in DNA and RNA in pristine samples from asteroid Ryugu, revealing that key ingredients for life existed in space billions of years ago. The remarkable finding adds to growing evidence from other asteroids and meteorites that these molecules were widespread…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261102075903.htm",
-    "image_url": null,
-    "published_at": "2026-11-03T10:58:24.000Z"
-  },
-  {
-    "headline": "NASA smashed into an asteroid. Now Hera is closing in to see what happened",
-    "summary": "Europe’s Hera spacecraft has captured its first clear view of two asteroids involved in NASA’s historic 2022 experiment to redirect a potentially dangerous space rock. Now approaching the pair, Hera will investigate the mysterious aftermath of the collision and uncover why the asteroid shifted far more than scientists…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261103003154.htm",
-    "image_url": null,
-    "published_at": "2026-11-03T09:46:21.000Z"
-  },
-  {
-    "headline": "NASA’s Voyager 1 is about to reach a historic one-light-day milestone",
-    "summary": "NASA’s Voyager 1 is approaching an extraordinary milestone nearly 50 years after its launch, even as engineers battle dwindling power and mysterious technical problems. A clever energy-saving maneuver has extended the spacecraft’s scientific mission, while an unexplained 48-hour communications blackout recently gave NA…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261103003152.htm",
-    "image_url": null,
-    "published_at": "2026-11-03T08:11:10.000Z"
-  },
-  {
-    "headline": "Scientists discover new Alzheimer’s drug that repairs DNA damage and reduces brain inflammation",
-    "summary": "Scientists have discovered that a drug originally developed for spinal cord injuries can tackle several key features of Alzheimer’s disease, including DNA damage and inflammation. Already tested for initial safety in humans, the experimental treatment could offer a faster path toward therapies that target the disease a…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261102075806.htm",
-    "image_url": null,
-    "published_at": "2026-11-03T04:11:58.000Z"
-  },
-  {
-    "headline": "Large Hadron Collider reveals evidence of Big Bang matter in surprisingly small collisions",
-    "summary": "Scientists at CERN's Large Hadron Collider have uncovered compelling new evidence that even relatively small atomic collisions can recreate the extraordinary state of matter that filled the universe moments after the Big Bang. Known as quark-gluon plasma, this exotic substance forms at temperatures more than 100,000 ti…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261031221211.htm",
-    "image_url": null,
-    "published_at": "2026-11-03T02:39:04.000Z"
-  },
-  {
-    "headline": "Scientists just found a loophole that could let black holes split in two",
-    "summary": "Scientists have discovered a possible loophole in the laws that normally prevent black holes from splitting apart, suggesting that extremely fast-spinning black holes might divide into two. The surprising finding raises the possibility of an entirely new black hole phenomenon that future telescopes could potentially de…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261101010525.htm",
-    "image_url": null,
-    "published_at": "2026-11-03T01:27:49.000Z"
-  },
-  {
-    "headline": "Scientists reverse liver cell aging and cut Alzheimer’s-linked protein in half",
-    "summary": "A surprising discovery suggests that rejuvenating the liver could help protect against Alzheimer’s disease and heart disease. USC researchers found that an experimental drug restored aging liver cells in rats, cutting levels of an Alzheimer’s-linked protein in half and bringing bad cholesterol down to youthful levels.…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261031221155.htm",
-    "image_url": null,
-    "published_at": "2026-11-03T00:34:59.000Z"
-  },
-  {
-    "headline": "Extra weight may be aging your brain faster than you think",
-    "summary": "A major 24-year study involving more than 8,200 adults suggests that excess body weight may accelerate brain aging, leading to faster declines in memory, concentration, and decision-making skills. The connection was particularly strong among people over 65, raising concerns about the long-term effects of obesity on bra…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261101010559.htm",
-    "image_url": null,
-    "published_at": "2026-11-02T13:55:28.000Z"
-  },
-  {
-    "headline": "IceCube detects ghost particles with 10 billion times the energy of solar neutrinos",
-    "summary": "Mysterious particles called neutrinos constantly stream through our bodies, and scientists are now detecting incredibly powerful versions arriving from distant cosmic sources using a massive observatory buried in Antarctic ice. These elusive “ghost particles” could hold extraordinary clues about the Big Bang, extreme c…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261101010533.htm",
-    "image_url": null,
-    "published_at": "2026-11-02T13:42:07.000Z"
-  },
-  {
-    "headline": "Experts say high blood pressure guidelines are missing half the equation",
-    "summary": "Scientists are calling for a major rethink of how we manage high blood pressure, suggesting that eating more potassium could be just as important as cutting back on salt. A new report finds that combining increased potassium intake with reduced sodium consumption may offer greater benefits for blood pressure control th…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261102075553.htm",
-    "image_url": null,
-    "published_at": "2026-11-02T13:10:42.000Z"
-  },
-  {
-    "headline": "New diabetes implant uses electricity to lower blood sugar and promote weight loss",
-    "summary": "Researchers have developed a remarkable new electronic implant that could transform type 2 diabetes treatment by lowering blood sugar without insulin or traditional drugs. The device uses a special electrically powered catalyst to convert excess glucose into a substance that the body eliminates through urine, potential…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261031221151.htm",
-    "image_url": null,
-    "published_at": "2026-11-02T12:47:18.000Z"
-  },
-  {
-    "headline": "Scientists discover that some “unhealthy” diets can boost cancer immunotherapy in mice",
-    "summary": "In a surprising discovery, scientists found that certain diets associated with obesity can make cancer immunotherapy more effective in mice, challenging traditional assumptions about diet and cancer treatment. The findings suggest that the secret may lie in how food interacts with gut bacteria to strengthen the immune…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261029072132.htm",
-    "image_url": null,
-    "published_at": "2026-11-02T12:13:03.000Z"
-  },
-  {
-    "headline": "NASA’s Perseverance Mars rover breaks historic record after traveling 28 miles",
-    "summary": "NASA’s Perseverance rover has set a historic record by traveling 28.10 miles across Mars, farther than any vehicle has ever driven on another world. Armed with groundbreaking autonomous navigation technology and increasingly advanced driving capabilities, the rover is pushing the boundaries of robotic exploration.",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261101010536.htm",
-    "image_url": null,
-    "published_at": "2026-11-02T11:28:04.000Z"
-  },
-  {
-    "headline": "NASA reveals a haunting skull hidden in Antarctica’s ice",
-    "summary": "NASA satellites have captured an eerie, skull-shaped formation on a remote Antarctic island, but its haunting appearance conceals a troubling warning about melting glaciers. Unusually warm winter temperatures have exposed large areas of dark ice, potentially accelerating future melting and gradually transforming the sk…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/11/261101010538.htm",
-    "image_url": null,
-    "published_at": "2026-11-02T09:50:36.000Z"
-  },
-  {
-    "headline": "30,000-year-old DNA reveals Ice Age Europeans were far more connected than we thought",
-    "summary": "Scientists have uncovered surprising DNA evidence that Europeans living more than 30,000 years ago were connected across vast distances, challenging the idea that ancient populations remained largely isolated. Genetic clues from human remains and cave sediments reveal prehistoric migration, long-lasting communities, an…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261031221153.htm",
-    "image_url": null,
-    "published_at": "2026-11-02T07:30:31.000Z"
-  },
-  {
-    "headline": "Even moderate drinking linked to cancer and early death, major study finds",
-    "summary": "A major new study challenges the idea that moderate drinking is safe, finding that even relatively small amounts of alcohol increase the risk of cancer, heart disease, and premature death. Researchers found no overall health benefits from drinking and warn that consuming more than one alcoholic beverage per day can sig…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261031221159.htm",
-    "image_url": null,
-    "published_at": "2026-11-02T04:12:24.000Z"
-  },
-  {
-    "headline": "NASA's Hubble and Webb discover ancient worlds that remember their past",
-    "summary": "NASA’s Hubble and James Webb Space Telescopes have uncovered surprising clues about the solar system’s origins by studying 27 tiny, distant objects beyond Neptune. Scientists discovered that these ancient building blocks of planets have remained remarkably unchanged for billions of years, while their unexpected sizes a…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261031221209.htm",
-    "image_url": null,
-    "published_at": "2026-11-02T03:07:01.000Z"
-  },
-  {
-    "headline": "Scientists find surprisingly little evidence that medical cannabis helps you sleep",
-    "summary": "A major new review challenges the growing enthusiasm for medical cannabis as an insomnia treatment, finding little reliable evidence that it improves sleep quality, sleep duration, or daytime functioning. Researchers caution that this doesn't mean cannabis is ineffective, only that existing studies are too weak to esta…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261031221157.htm",
-    "image_url": null,
-    "published_at": "2026-11-02T01:46:26.000Z"
-  },
-  {
-    "headline": "Scientists discover a surprising brain benefit of eating peanuts every day",
-    "summary": "A surprising new study suggests that eating peanuts every day could help support brain health and memory in older adults. Researchers found that consuming about two servings of unsalted, skin-roasted peanuts daily for 16 weeks improved insulin responsiveness in brain regions important for memory, a function that often…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261030003001.htm",
-    "image_url": null,
-    "published_at": "2026-11-01T13:24:51.000Z"
-  },
-  {
-    "headline": "Common pesticide linked to 2.5 times the risk of Parkinson’s disease",
-    "summary": "A UCLA study found that long-term exposure to a common pesticide was linked to more than 2.5 times the risk of Parkinson's disease. Scientists also uncovered how the chemical damages brain cells and identified a promising way to protect them.",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261031013035.htm",
-    "image_url": null,
-    "published_at": "2026-11-01T12:33:13.000Z"
-  },
-  {
-    "headline": "Scientists shrink Archimedes’ screw to the size of a single molecule",
-    "summary": "Scientists have built a groundbreaking molecular motor that spins in either direction using electricity, inspired by a machine invented more than 2,000 years ago. Even more remarkably, its rotation can boost electrical conductivity by up to 100 times, potentially transforming the future of molecular electronics.",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261030002940.htm",
-    "image_url": null,
-    "published_at": "2026-11-01T11:55:46.000Z"
-  },
-  {
-    "headline": "The Great Barrier Reef's most notorious coral killer may actually be helping it",
-    "summary": "Crown-of-thorns starfish are notorious for devouring coral reefs, but surprising new research reveals these spiny predators may actually help reefs thrive when their populations are kept in check. Scientists studying Australia's Great Barrier Reef discovered that nearly 75% of observed starfish feeding events left behi…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261030002957.htm",
-    "image_url": null,
-    "published_at": "2026-11-01T11:45:10.000Z"
-  },
-  {
-    "headline": "Drinking tea may help protect your heart, but there’s a surprising catch",
-    "summary": "A massive study of nearly 486,000 adults found that regularly drinking tea was associated with an 11% lower risk of heart and blood vessel diseases. The lowest risk was linked to drinking roughly six to eight cups per day, with black tea showing more consistent benefits than green tea.",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261031221203.htm",
-    "image_url": null,
-    "published_at": "2026-11-01T11:29:04.000Z"
-  },
-  {
-    "headline": "Scientists use sound waves to deliver a new attack on deadly brain cancer",
-    "summary": "Scientists at the University of Virginia have developed a promising new strategy to fight glioblastoma, one of the deadliest and most difficult-to-treat forms of brain cancer. Their experimental approach combines focused ultrasound, tiny nanoparticles, and genetic molecules called microRNAs to attack multiple cancer-dr…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261030003017.htm",
-    "image_url": null,
-    "published_at": "2026-11-01T10:49:13.000Z"
-  },
-  {
-    "headline": "Ancient ape fossil in Egypt could rewrite the story of human origins",
-    "summary": "A 17- to 18-million-year-old ape fossil discovered in Egypt is challenging long-held beliefs about where the ancestors of humans and other modern apes first evolved. Scientists now suspect that North Africa and the Middle East, rather than East Africa, may have been the cradle of modern ape evolution.",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261031011638.htm",
-    "image_url": null,
-    "published_at": "2026-11-01T10:32:46.000Z"
-  },
-  {
-    "headline": "Scientists say a forgotten particle may explain why the universe exists",
-    "summary": "A mysterious particle overlooked for decades may hold the key to why matter survived the Big Bang, allowing stars, planets, and life to exist. Scientists believe this forgotten neutrino reshaped the early universe and may have left detectable gravitational wave signals that could help unlock the cosmos’s deepest myster…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261031221201.htm",
-    "image_url": null,
-    "published_at": "2026-11-01T04:33:36.000Z"
-  },
-  {
-    "headline": "Scientists discover the hidden “muscles” trees use to straighten themselves",
-    "summary": "Scientists have discovered that trees can sense their own shape and straighten their trunks using specialized wood that acts like opposing muscles. This remarkable ability helps trees maintain their posture and could lead to stronger forests, better timber, and more resilient crops.",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261030003006.htm",
-    "image_url": null,
-    "published_at": "2026-11-01T02:44:28.000Z"
-  },
-  {
-    "headline": "Scientists discover a hidden driver of high cholesterol and a way to stop it",
-    "summary": "Scientists have uncovered a hidden mechanism that allows high-cholesterol diets to undermine the body's natural cholesterol defenses, and blocking it dramatically lowered harmful LDL cholesterol in mice. Even more promising, an experimental drug targeting this pathway has already passed an early human safety trial, pot…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261030003003.htm",
-    "image_url": null,
-    "published_at": "2026-11-01T01:57:50.000Z"
-  },
-  {
-    "headline": "Scientists finally discover how a common gut bacterium can trigger colon cancer",
-    "summary": "Scientists at Johns Hopkins have uncovered a crucial missing link between a common gut bacterium and colorectal cancer, solving a mystery that has puzzled researchers for nearly two decades. The bacterium, Bacteroides fragilis, produces a toxin that damages the colon’s protective lining, triggers chronic inflammation,…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261031012912.htm",
-    "image_url": null,
-    "published_at": "2026-10-31T13:49:23.000Z"
-  },
-  {
-    "headline": "A mysterious 4,000-year-old wall is rewriting North Africa’s history",
-    "summary": "A remarkable 4,000-year-old defensive structure discovered in Morocco is rewriting what scientists thought they knew about ancient North African civilizations. The massive fortifications reveal unexpectedly sophisticated prehistoric societies and suggest that the region played a much greater role in Mediterranean histo…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261030003022.htm",
-    "image_url": null,
-    "published_at": "2026-10-31T13:09:49.000Z"
-  },
-  {
-    "headline": "Scientists discover metals that defy the deep freeze at -424°F",
-    "summary": "Scientists have discovered a surprising mechanism that allows certain metals to resist cracking at temperatures as low as -253°C (-424°F), when similar materials typically become dangerously brittle. Instead of breaking, two experimental alloys reorganize their internal structures, creating new ways to absorb stress an…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261029072127.htm",
-    "image_url": null,
-    "published_at": "2026-10-31T12:45:59.000Z"
-  },
-  {
-    "headline": "75,000-year-old Neanderthal may have been killed by a spear aimed at the heart",
-    "summary": "A Neanderthal who died 75,000 years ago may have been killed by a wooden spear deliberately aimed at the heart, revealing rare evidence of prehistoric violence. A circular hole in the shoulder blade suggests the weapon pierced the chest and caused a rapidly fatal injury. Surprisingly, the same individual had survived a…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261029072126.htm",
-    "image_url": null,
-    "published_at": "2026-10-31T11:05:20.000Z"
-  },
-  {
-    "headline": "Scientists discover a bacterial defense so strange they thought it was broken",
-    "summary": "Scientists have discovered a bizarre bacterial defense system that works almost completely backward from anything seen before. Unlike typical bacterial immune systems that keep a deadly toxin under control until a virus attacks, this unusual mechanism waits until an infection begins before producing the DNA that switch…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261029072123.htm",
-    "image_url": null,
-    "published_at": "2026-10-31T10:38:30.000Z"
-  },
-  {
-    "headline": "Oyster stocks have plunged in the Chesapeake. This resident wants to bring them back",
-    "summary": "Oyster reefs once abounded in the Chesapeake, but overharvesting slashed their populations, leading to poorer water quality and less habitat for other species. Now, researchers and local residents are finding creative ways to bring their numbers back up.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/31/nx-s1-6011228/oyster-farming-conservation-chesapeake-bay",
-    "image_url": null,
-    "published_at": "2026-10-31T09:00:00.000Z"
-  },
-  {
-    "headline": "A surprising vitamin A discovery is changing what scientists know about vision",
-    "summary": "Scientists at Johns Hopkins University have uncovered a surprising process that helps humans develop sharp vision before birth, challenging decades of assumptions about how the eye forms. Using miniature human retinas grown in the lab, researchers discovered that a vitamin A derivative and thyroid hormones work togethe…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261028234813.htm",
-    "image_url": null,
-    "published_at": "2026-10-31T04:31:41.000Z"
-  },
-  {
-    "headline": "Scientists smash oxygen nuclei to recreate matter from the Big Bang",
-    "summary": "Scientists have recreated a primordial state of matter from the dawn of the universe by colliding oxygen nuclei at nearly the speed of light. The surprising results show that this exotic substance can form in smaller, lower-energy collisions than previously demonstrated, challenging the known boundaries of early-univer…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261030002935.htm",
-    "image_url": null,
-    "published_at": "2026-10-31T02:09:38.000Z"
-  },
-  {
-    "headline": "A simple blood test could reveal Alzheimer’s risk 10 years before symptoms",
-    "summary": "A major international study found that a simple blood test could help predict Alzheimer’s-related cognitive decline years before symptoms appear, with the highest-risk individuals facing a 38% chance of impairment within five years and an estimated 78% chance within 10 years. Scientists believe the discovery could pave…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261029072142.htm",
-    "image_url": null,
-    "published_at": "2026-10-31T00:59:52.000Z"
-  },
-  {
-    "headline": "This week in science: mysterious X-rays, movement and learning, and memory formation",
-    "summary": "Emily Kwong and Ari Daniel of NPR's Short Wave talk about mysterious X-ray objects, the link between movement and learning and how a small part of the brain triggers memory formation.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/30/nx-s1-6013638/this-week-in-science-mysterious-x-rays-movement-and-learning-and-memory-formation",
-    "image_url": null,
-    "published_at": "2026-10-30T21:56:39.000Z"
-  },
-  {
-    "headline": "Type 2 diabetes breakthrough as 54% achieve remission in just 6 months",
-    "summary": "A promising new study suggests that more than half of younger adults with type 2 diabetes could achieve remission in just six months through a combination of a low-calorie diet and structured exercise. Researchers found that 54% of participants under age 45 who followed an intensive diet and exercise program achieved r…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261029072129.htm",
-    "image_url": null,
-    "published_at": "2026-10-30T12:12:46.000Z"
-  },
-  {
-    "headline": "Physicists created a tiny universe and watched time emerge without a clock",
-    "summary": "Scientists have created a miniature universe in the laboratory that could help answer one of the biggest mysteries in physics: What is time, and where does it come from? Using 24,000 ultracold atoms, a University of Birmingham researcher built an isolated quantum system that repeatedly expands and contracts, mimicking…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261028234703.htm",
-    "image_url": null,
-    "published_at": "2026-10-30T11:42:36.000Z"
-  },
-  {
-    "headline": "The asteroid killed the dinosaurs. Why did crocodiles survive?",
-    "summary": "Scientists may have solved a 66-million-year-old mystery: how crocodiles survived the asteroid that wiped out the dinosaurs. A sweeping analysis of fossils and ancient climates suggests that their preference for warm environments placed them in tropical refuges that remained habitable even after the catastrophic impact…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261030002922.htm",
-    "image_url": null,
-    "published_at": "2026-10-30T11:34:16.000Z"
-  },
-  {
-    "headline": "A computer scientist breaks through a limit that stood since 1996",
-    "summary": "A computer scientist has achieved a breakthrough in a nearly 25-year-old problem involving how computers calculate distances across enormous networks. The new algorithm delivers more reliable estimates for closely connected points without sacrificing speed, overcoming a longstanding limitation of earlier methods. Its s…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261029072146.htm",
-    "image_url": null,
-    "published_at": "2026-10-30T11:08:52.000Z"
-  },
-  {
-    "headline": "Hubble reveals a stunning twist in how the universe emerged from darkness",
-    "summary": "A surprising discovery by astronomers using the Hubble Space Telescope is challenging a leading explanation for how the early universe emerged from a dense fog of hydrogen roughly 13 billion years ago. Scientists once believed powerful winds from exploding stars helped radiation escape galaxies and clear that cosmic fo…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261029072113.htm",
-    "image_url": null,
-    "published_at": "2026-10-30T10:50:22.000Z"
-  },
-  {
-    "headline": "Scientists reveal a hidden snakebite crisis killing up to 513,000 people a year",
-    "summary": "A startling new study suggests that venomous snakebites are killing far more people worldwide than official statistics indicate, with an estimated 274,000 to 513,000 deaths every year. Researchers found that as many as 7 million people could suffer snake envenoming annually, while more than 800,000 survivors are left w…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261029072117.htm",
-    "image_url": null,
-    "published_at": "2026-10-30T10:37:00.000Z"
-  },
-  {
-    "headline": "Why some “lower-risk” childhood cancers turn deadly",
-    "summary": "Scientists have uncovered hidden aggressive cancer cells in children whose tumors were previously considered lower risk, revealing why some cases of rhabdomyosarcoma become unexpectedly deadly. The discovery could help doctors identify dangerous tumors earlier and develop personalized treatments that improve survival w…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261028232717.htm",
-    "image_url": null,
-    "published_at": "2026-10-30T10:15:28.000Z"
-  },
-  {
-    "headline": "Astronauts just gave the International Space Station a powerful upgrade",
-    "summary": "Two astronauts completed a 7-hour, 11-minute spacewalk to install a new solar array on the International Space Station, bringing NASA one step closer to a major power upgrade. Once the final array is installed on November 5, the station will have up to 30% more available power, supporting critical operations and its ev…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261030002931.htm",
-    "image_url": null,
-    "published_at": "2026-10-30T06:12:55.000Z"
-  },
-  {
-    "headline": "Scientists confirm global warming is accelerating faster than ever recorded",
-    "summary": "Earth is warming faster than ever recorded, with scientists detecting a major acceleration in global temperatures since around 2015. A new study reveals that the warming rate has surged to approximately 0.35°C per decade, nearly double the average pace observed from 1970 to 2015. After removing natural climate fluctuat…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261027231200.htm",
-    "image_url": null,
-    "published_at": "2026-10-30T03:50:51.000Z"
-  },
-  {
-    "headline": "A mysterious star system just 16 light-years away may be hiding habitable planets",
-    "summary": "Astronomers have solved a 170-year-old planetary mystery in a nearby two-star system, discovering that a mysterious wobble was caused by stellar activity rather than a giant planet. Although Jupiter-sized worlds have been ruled out in key regions, smaller, potentially habitable planets could still be waiting to be disc…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261028232711.htm",
-    "image_url": null,
-    "published_at": "2026-10-30T03:17:17.000Z"
-  },
-  {
-    "headline": "Scientists discover mysterious seahorse lookalikes that no one has ever seen alive",
-    "summary": "Scientists have discovered that three bizarre deep-sea fish that look exactly like seahorses actually belong to a separate evolutionary group, proving that nature created the same unusual body shape more than once. Nicknamed \"sea muppets,\" these elusive creatures are known from just seven specimens, and no one has ever…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261029072119.htm",
-    "image_url": null,
-    "published_at": "2026-10-30T02:07:19.000Z"
-  },
-  {
-    "headline": "Scientists discover why chronic back pain feels so personal",
-    "summary": "A surprising discovery at UC San Diego suggests that chronic lower back pain may become deeply embedded in the brain's sense of personal identity. Researchers found that movement-triggered pain activates a brain network associated with self-awareness and memories, even though ordinary acute pain typically shuts this ne…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261028232706.htm",
-    "image_url": null,
-    "published_at": "2026-10-30T00:26:37.000Z"
-  },
-  {
-    "headline": "Even birds get jet lagged, study shows",
-    "summary": "A species of seabirds appears to become disoriented on flights back to its nest due to shifting time zones.",
-    "publisher": "NPR",
-    "url": "https://www.npr.org/2026/10/29/nx-s1-6019228/manx-shearwater-jet-lag-birds",
-    "image_url": null,
-    "published_at": "2026-10-29T18:00:00.000Z"
-  },
-  {
-    "headline": "A single brain signal may explain schizophrenia's most puzzling symptoms",
-    "summary": "Scientists have identified a weakened brain signal that may connect several seemingly unrelated symptoms of schizophrenia, including sensory processing difficulties, disorganized speech, and greater symptom severity. The surprising discovery could help explain the disorder's underlying mechanisms and potentially lead t…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261028232659.htm",
-    "image_url": null,
-    "published_at": "2026-10-29T13:14:52.000Z"
-  },
-  {
-    "headline": "Six popular sugar substitutes linked to faster brain aging",
-    "summary": "A study of nearly 13,000 adults found that people consuming the most artificial sweeteners experienced a 62% faster decline in memory and thinking skills, equivalent to approximately 1.6 additional years of brain aging. Six popular sweeteners were linked to faster cognitive decline, raising concerns about the long-term…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261028234238.htm",
-    "image_url": null,
-    "published_at": "2026-10-29T13:04:04.000Z"
-  },
-  {
-    "headline": "A 700,000-year-old elephant tooth reveals a lost world where early humans lived",
-    "summary": "A remarkably preserved elephant tooth dating back nearly 700,000 years has revealed a surprisingly lush prehistoric world where giant elephants and early humans lived side by side. Discovered in northern Israel alongside ancient stone tools, the tooth belonged to a straight-tusked elephant, one of the largest land mamm…",
-    "publisher": "ScienceDaily",
-    "url": "https://www.sciencedaily.com/releases/2026/10/261028232709.htm",
-    "image_url": null,
-    "published_at": "2026-10-29T12:38:53.000Z"
   }
 ]

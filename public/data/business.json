@@ -1,5 +1,325 @@
 [
   {
+    "headline": "Jobs market hits the brakes with 'shocking' 6,000 drop in November, clouding the picture for the Fed",
+    "summary": "Nonfarm payrolls were expected to grow by 86,000 in November while the unemployment rate held at 4.1%, according to the Dow Jones consensus.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/jobs-report-november-2026-.html",
+    "image_url": null,
+    "published_at": "2026-12-04T15:23:17.000Z"
+  },
+  {
+    "headline": "Bitcoin flirts with breaking $50,000 mark after 'largest capitulation' ever",
+    "summary": "Bitcoin saw its \"largest capitulation day ever,\" on Thursday, according to data platform Glassnode, with holders realizing $4 billion in losses.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/bitcoin-price-today-quantum-fears.html",
+    "image_url": null,
+    "published_at": "2026-12-04T15:10:47.000Z"
+  },
+  {
+    "headline": "Bitcoin sell-off tests Trump Media’s new $200 million loan",
+    "summary": "Bitcoin's plunge exposed a risk in Trump Media's newly refinanced debt, where one of the lenders could liquidate the bitcoin backing a $200 million loan.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/bitcoin-sell-off-tests-trump-media-new-200-million-loan.html",
+    "image_url": null,
+    "published_at": "2026-12-04T15:02:30.000Z"
+  },
+  {
+    "headline": "Trump says he ‘saw nothing criminal’ in Huang’s testimony, wants Congress to wrap hearings",
+    "summary": "Nvidia CEO Jensen Huang was grilled by senators about his affair with a suspected Chinese spy whose company is under investigation for possible chip diversion.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/trump-jensen-huang-nvidia-china.html",
+    "image_url": null,
+    "published_at": "2026-12-04T14:55:02.000Z"
+  },
+  {
+    "headline": "Deadline extended: Nominate a leader for the 2027 CNBC Changemakers list of women transforming business",
+    "summary": "CNBC is now accepting nominations for its annual Changemakers list of women leading and disrupting in business, from the S&P 500 to sports and philanthropy.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/09/29/2027-cnbc-changemakers-nominate-leader-women-transforming-business.html",
+    "image_url": null,
+    "published_at": "2026-12-04T14:00:32.000Z"
+  },
+  {
+    "headline": "Pathstone launches private aviation advisory as wealth managers broaden services for the ultra-rich",
+    "summary": "The race among wealth advisers to become rich clients' one-stop shop is moving to the tarmac.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/pathstone-launches-private-aviation-advisory-for-ultra-rich-clients.html",
+    "image_url": null,
+    "published_at": "2026-12-04T14:00:02.000Z"
+  },
+  {
+    "headline": "The cyber industry’s 'open secret': AI attacks are overwhelming the firms meant to stop them",
+    "summary": "Cybersecurity teams are facing rising AI-assisted attacks as Anthropic’s research has added urgency to post-quantum migration",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
+    "image_url": null,
+    "published_at": "2026-12-04T13:58:13.000Z"
+  },
+  {
+    "headline": "World economy’s ‘buffers wearing thin’ as OECD warns AI sell-off could hamper global growth",
+    "summary": "The OECD raised its global growth forecast Friday, but warned inflation, high debt and financial market risks could test an increasingly thin economic cushion.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/oecd-growth-forecast-ai-sell-off.html",
+    "image_url": null,
+    "published_at": "2026-12-04T13:57:27.000Z"
+  },
+  {
+    "headline": "Sen. Kevin Cramer says Nvidia CEO Jensen Huang is ‘too cozy’ with China",
+    "summary": "Sen. Kevin Cramer told CNBC that Nvidia CEO Jensen Huang downplayed the risks of doing business with China, as lawmakers scrutinize U.S. chip export controls.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/kevin-cramer-jensen-huang-china-chip-risks.html",
+    "image_url": null,
+    "published_at": "2026-12-04T13:39:52.000Z"
+  },
+  {
+    "headline": "Trump says he received phone call from Warsh ahead of Fed meeting",
+    "summary": "Trump said the pair discussed the economy and the labor market.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
+    "image_url": null,
+    "published_at": "2026-12-04T13:25:44.000Z"
+  },
+  {
+    "headline": "Why this venture capitalist is betting on a token for U.S. home prices",
+    "summary": "MetaProp, a venture capital firm, is backing a startup called USHP which bills itself as \"the first tokenized liquid index product tracking U.S. home prices.\"",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/why-this-venture-capitalist-is-betting-on-a-token-for-us-home-prices.html",
+    "image_url": null,
+    "published_at": "2026-12-04T13:25:03.000Z"
+  },
+  {
+    "headline": "Why the Russian exclave of Kaliningrad is back in the spotlight as a NATO flashpoint",
+    "summary": "Russia has accused European governments of discussing plans to blockade and potentially annex Kaliningrad.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/kaliningrad-russia-nato-burnham-macron-call.html",
+    "image_url": null,
+    "published_at": "2026-12-04T12:50:03.000Z"
+  },
+  {
+    "headline": "Jensen Huang’s brutal congressional hearing was just the start for Nvidia. Here’s what comes next",
+    "summary": "The pressure is set to continue, with Commerce Secretary Howard Lutnick due to testify under oath before the Senate Banking Committee on Dec. 17.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+    "image_url": null,
+    "published_at": "2026-12-04T12:26:31.000Z"
+  },
+  {
+    "headline": "Tesla CEO Elon Musk warns of Cybercab risks: ‘Taxi life is a hard life’",
+    "summary": "Musk told Tesla shareholders that the company isn't quite ready to sell its Cybercab driverless vehicles to the masses.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/tesla-ceo-elon-musk-warns-of-cybercab-risk-taxi-life-is-a-hard-life.html",
+    "image_url": null,
+    "published_at": "2026-12-04T12:21:01.000Z"
+  },
+  {
+    "headline": "How confidence hurts you (in sports betting)",
+    "summary": "Sports gamblers already think they're making more money on average than they are. But a study shows this type of bet is particularly costly.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/sections/planet-money/2026/12/04/nx-s1-6064047/how-confidence-hurts-you-in-sports-betting",
+    "image_url": null,
+    "published_at": "2026-12-04T12:00:00.000Z"
+  },
+  {
+    "headline": "CNBC’s Official Formula 1 Team Valuations 2026: Ferrari leads the pack at $10 billion, average team worth $5.4 billion",
+    "summary": "CNBC’s 2026 Formula 1 team valuations rank Ferrari first at $10 billion, with the sport’s 11 teams averaging $5.4 billion.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/formula-1-team-valuations-2026-ferrari-leads-at-10-billion.html",
+    "image_url": null,
+    "published_at": "2026-12-04T11:57:37.000Z"
+  },
+  {
+    "headline": "Neoclouds, chip stocks plunge as WSJ reports OpenAI fourth-quarter revenue weakness",
+    "summary": "ChatGPT-maker OpenAI is falling behind internal revenue targets for its fourth quarter, according to the WSJ, which could weigh on a potential 2027 IPO.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html",
+    "image_url": null,
+    "published_at": "2026-12-04T10:35:14.000Z"
+  },
+  {
+    "headline": "AI agents can save you money — but this is what you have to give up",
+    "summary": "Getting the most out of agents requires handing over more privacy to tech companies with a mixed record on user data.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/12/04/nx-s1-6037745/ai-agents-chatbots-muse-shopping",
+    "image_url": null,
+    "published_at": "2026-12-04T10:00:00.000Z"
+  },
+  {
+    "headline": "AI, quantum computing and encryption security explained",
+    "summary": "Cryptography, encryption, post-quantum cryptography — these are all terms you may have come across. Let's break down what's happened and what it all means.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/ai-quantum-encryption-security.html",
+    "image_url": null,
+    "published_at": "2026-12-04T07:19:31.000Z"
+  },
+  {
+    "headline": "U.S. soldiers' accounts reportedly dispute Army findings on deadly Iranian drone strike in Kuwait",
+    "summary": "U.S. soldiers who survived Iranian attacks described poor military defense and chaotic medical response, contrasting with the Army's claim it did all it could.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/iran-war-trump-hormuz-oil-.html",
+    "image_url": null,
+    "published_at": "2026-12-04T06:57:20.000Z"
+  },
+  {
+    "headline": "How much data is too much? Inside Max Verstappen's data-driven approach to Formula 1",
+    "summary": "Max Verstappen told CNBC how he balances data, experience and instinct as Formula 1 teams process ever growing amounts of information.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/max-verstappen-f1-data-driven-ai.html",
+    "image_url": null,
+    "published_at": "2026-12-04T06:55:42.000Z"
+  },
+  {
+    "headline": "Indonesia discovers over $200 billion in rare earth reserves, Prabowo says",
+    "summary": "President Prabowo Subianto said Indonesia has identified more than $200 billion in new rare earth reserves as it expands its mineral ambitions.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/indonesia-rare-earth-financial-center.html",
+    "image_url": null,
+    "published_at": "2026-12-04T06:50:38.000Z"
+  },
+  {
+    "headline": "A piracy ring nabbed nearly $13 million in crypto from streaming ads. Its leader got 10 years in prison",
+    "summary": "The leader of a Vietnamese streaming piracy ring was sentenced to 10 years in prison after taking in nearly $13 million in USDT, or Tether, for seven years.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/hianime-piracy-vietnam-sentence.html",
+    "image_url": null,
+    "published_at": "2026-12-04T06:19:31.000Z"
+  },
+  {
+    "headline": "Delta's Singapore return raises premium threat to Singapore Airlines, analysts say",
+    "summary": "Delta will return to Singapore in 2027 with a Seattle route that analysts say could challenge Singapore Airlines for premium travelers.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/delta-singapore-airlines-premium-threat.html",
+    "image_url": null,
+    "published_at": "2026-12-04T04:14:50.000Z"
+  },
+  {
+    "headline": "Moody's downgrades Nike on prolonged turnaround, weak cash flow",
+    "summary": "Moody's cut Nike's senior unsecured rating to A3 from A2 and kept its outlook negative, citing a prolonged turnaround and pressure in Greater China.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/moodys-nike-investment-rating-downgrade.html",
+    "image_url": null,
+    "published_at": "2026-12-04T02:48:30.000Z"
+  },
+  {
+    "headline": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
+    "summary": "Foundation CEO Sankaet Pathak fired co-founder Mike LeBlanc after LeBlanc pressed him to repay a $4.6 million loan the startup made to Pathak, sources told CNBC.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
+    "image_url": null,
+    "published_at": "2026-12-04T02:13:48.000Z"
+  },
+  {
+    "headline": "Anthropic to join Nasdaq-100 Index under fast-entry rules for newly listed companies",
+    "summary": "Anthropic will join the Nasdaq-100 Index in December under an accelerated inclusion process for newly listed companies, Nasdaq said.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+    "image_url": null,
+    "published_at": "2026-12-04T01:49:17.000Z"
+  },
+  {
+    "headline": "YouTube to pay $415 million to air the Oscars in a multiyear deal",
+    "summary": "YouTube will pay the Academy of Motion Picture Arts and Sciences a lower yearly average than what Disney currently pays for the awards show media rights.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/youtube-oscars-rights-deal.html",
+    "image_url": null,
+    "published_at": "2026-12-03T23:08:47.000Z"
+  },
+  {
+    "headline": "‘You sold out your country’: Six takeaways from the Nvidia CEO’s Senate hearing",
+    "summary": "Huang received harsh treatment from senators of both parties, even as Trump chimed in from Truth Social to praise the Nvidia CEO and push back on Democrats.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/jensen-huang-senate-testimony-takeaways.html",
+    "image_url": null,
+    "published_at": "2026-12-03T22:08:09.000Z"
+  },
+  {
+    "headline": "Tesla Chair Robyn Denholm says company hasn't reached merger agreement with SpaceX",
+    "summary": "At Tesla's annual shareholders meeting, Chair Robyn Denholm said the automaker hasn't come to terms with SpaceX on a deal.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/tesla-sa.html",
+    "image_url": null,
+    "published_at": "2026-12-03T21:37:14.000Z"
+  },
+  {
+    "headline": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+    "summary": "The company already secured 24 launches with Blue Origin, which is working to return its New Glenn rocket to flight after a massive explosion in May.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+    "image_url": null,
+    "published_at": "2026-12-03T20:55:47.000Z"
+  },
+  {
+    "headline": "What we learned from Nvidia CEO Jensen Huang's Senate testimony",
+    "summary": "Huang acknowledged for the first time that Nvidia's advanced AI chips were smuggled to China. His testimony shed new light on his affair with a woman who is allegedly tied to Chinese intelligence.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/12/03/nx-s1-6062183/takeaways-nvidia-jensen-huang-senate-testimony",
+    "image_url": null,
+    "published_at": "2026-12-03T19:17:02.000Z"
+  },
+  {
+    "headline": "Nvidia’s chips helped train a Chinese satellite’s AI. Then Iran used it to attack the U.S.",
+    "summary": "Nvidia chips were used to train an Iranian-owned satellite's AI, according to documents reviewed by CNBC. The satellite targeted U.S. military bases.",
+    "publisher": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/03/nvidia-china-iran-satellite-attack.html",
+    "image_url": null,
+    "published_at": "2026-12-03T18:01:31.000Z"
+  },
+  {
+    "headline": "New hires need critical-thinking skills more than AI tricks, companies say",
+    "summary": "With technology changing so rapidly, it turns out it's the old-fashioned soft skills that employers think will help new hires keep up.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/12/02/nx-s1-6058061/jobs-hiring-ai-communication-critical-thinking",
+    "image_url": null,
+    "published_at": "2026-12-02T10:00:00.000Z"
+  },
+  {
+    "headline": "Legendary investor Warren Buffett dies",
+    "summary": "Buffett was widely considered one of the world's greatest investors. Yet despite the accolades, he remained an unpretentious son of Omaha.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/12/01/nx-s1-1001421/warren-buffett-investor-obituary-berkshire-hathaway",
+    "image_url": null,
+    "published_at": "2026-12-01T23:20:45.000Z"
+  },
+  {
+    "headline": "Why Scott Bessent is seen as a 'transformational' Treasury Secretary",
+    "summary": "New Yorker staff writer Jason Zengerle discusses his profile of Bessent, who made a fortune working for billionaire George Soros before becoming MAGA. He's now tasked with steering the U.S. economy.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/12/01/nx-s1-6059522/why-scott-bessent-is-seen-as-a-transformational-treasury-secretary",
+    "image_url": null,
+    "published_at": "2026-12-01T18:10:24.000Z"
+  },
+  {
+    "headline": "AI is coming for Santa's job. How much is a human ho-ho-ho really worth?",
+    "summary": "\"Elf Annie\" built a business selling live phone calls with Santa. Now she's facing a question familiar to workers far beyond the North Pole. What happens when AI can do your job for less?",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/sections/planet-money/2026/12/01/g-s1-155890/ai-is-coming-for-santas-job-how-much-is-a-human-ho-ho-ho-really-worth",
+    "image_url": null,
+    "published_at": "2026-12-01T11:30:00.000Z"
+  },
+  {
+    "headline": "Lawmakers describe 'willful blindness' by Nvidia's Huang about national security",
+    "summary": "Republicans and Democrats said Jensen Huang's closed-door testimony raises concerns about the CEO's behavior and the Trump administration's handling of AI chip trade with China.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/12/01/nx-s1-6059384/congress-nvidia-jensen-huang-hearings",
+    "image_url": null,
+    "published_at": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "headline": "Even Trump voters say they are feeling it: the economic toll of ICE raids",
+    "summary": "Economists are getting a clearer picture of the cost that Trump's historic immigration crackdown is having.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/12/01/nx-s1-6054157/trump-immigration-ice-raids-economy-costs",
+    "image_url": null,
+    "published_at": "2026-12-01T10:00:00.000Z"
+  },
+  {
+    "headline": "Thriftmas: Holiday shoppers are choosing second-hand stores to save money this year",
+    "summary": "Many shoppers are bucking high prices this holiday season by shopping at thrift stores. NPR's Emily Feng visits Fia Thomas's thrift store in Washington, D.C. with Post reporter Maggie Penman.",
+    "publisher": "NPR",
+    "url": "https://www.npr.org/2026/11/29/nx-s1-6054130/thriftmas-holiday-shoppers-are-choosing-second-hand-stores-to-save-money-this-year",
+    "image_url": null,
+    "published_at": "2026-11-29T13:31:15.000Z"
+  },
+  {
     "headline": "Jensen Huang's return did little to ease AI jitters. We used the weakness to buy",
     "summary": "Jensen Huang's return sparked a fleeting AI rally, but persistent market volatility gave us another opportunity to put cash to work.",
     "publisher": "CNBC",
@@ -1278,325 +1598,5 @@
     "url": "https://www.npr.org/2026/11/05/nx-s1-6029365/gas-diesel-price-congress-midterms",
     "image_url": null,
     "published_at": "2026-11-05T10:00:00.000Z"
-  },
-  {
-    "headline": "Inside the chip talent war: Trade secrets and rising Chinese rivals",
-    "summary": "Growing competition for semiconductor talent is fueling a battle over trade secrets as Chinese chipmakers gain ground.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/05/semiconductor-china-korea-talents-rivalry.html",
-    "image_url": null,
-    "published_at": "2026-11-05T03:53:18.000Z"
-  },
-  {
-    "headline": "LIV Golf faces liquidation after BC Partners scraps rescue plan",
-    "summary": "LIV Golf faces liquidation after BC Partners dropped a proposed $300 million rescue plan amid insufficient player commitments.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/05/liv-golf-liquidation-bc-partners.html",
-    "image_url": null,
-    "published_at": "2026-11-05T03:11:58.000Z"
-  },
-  {
-    "headline": "Prediction markets cement their status after forecasting Democratic sweep of Congress",
-    "summary": "Prediction markets projected election results well before media outlets in an effort to position themselves as fast, reliable news sources.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/prediction-markets-2026-midterms-election-results.html",
-    "image_url": null,
-    "published_at": "2026-11-05T02:07:35.000Z"
-  },
-  {
-    "headline": "White House panel delays hearing on Fed's Lisa Cook to Dec. 14",
-    "summary": "President Donald Trump first tried to fire Lisa Cook in August 2025, but the Supreme Court in June blocked him from doing so, for now.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/trump-federal-reserve-lisa-cook-hearing.html",
-    "image_url": null,
-    "published_at": "2026-11-05T01:11:26.000Z"
-  },
-  {
-    "headline": "NextDC shares surge 43% after Goodman, Digital Realty stake purchases",
-    "summary": "NextDC shares surged more than 40% Thursday morning after Goodman Group and Digital Realty sought to acquire up to a 9.9% stake.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/05/nextdc-goodman-group-digital-realty-data-centers-.html",
-    "image_url": null,
-    "published_at": "2026-11-05T00:24:57.000Z"
-  },
-  {
-    "headline": "Snap shares fall over 10% on third-quarter revenue miss",
-    "summary": "Snap misses on revenue and daily active users in third-quarter earnings reported Wednesday.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/snap-q3-earnings-report-2026.html",
-    "image_url": null,
-    "published_at": "2026-11-05T00:14:47.000Z"
-  },
-  {
-    "headline": "Inside India newsletter: India weighs a tax cut to win over foreign investors. Will it work?",
-    "summary": "Foreign investors are losing their appetite for Indian equities, with their holdings touching an all-time low of 14%.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/05/india-tax-foreign-investors-nifty.html",
-    "image_url": null,
-    "published_at": "2026-11-05T00:04:36.000Z"
-  },
-  {
-    "headline": "Democrats flip dozens of GOP seats. Republicans haven't flipped a single one",
-    "summary": "Democrats have flipped seven Senate seats, nearly 30 House districts, five governorships and up to 12 state legislative chambers in a historic 2026 midterm rout.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/democrats-2026-midterm-election-results.html",
-    "image_url": null,
-    "published_at": "2026-11-04T23:44:18.000Z"
-  },
-  {
-    "headline": "Qualcomm stock drops 7% on weak earnings forecast as memory shortage weighs on smartphone sales",
-    "summary": "Qualcomm delivered better-than-expected results but issued a weak earnings forecast.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/qualcomm-qcom-earnings-report-q4-2026.html",
-    "image_url": null,
-    "published_at": "2026-11-04T23:38:11.000Z"
-  },
-  {
-    "headline": "A 'demand decade' ahead for energy? BP, Baker Hughes CEOs weigh the investment outlook",
-    "summary": "Rising energy demand offers investment opportunities, but geopolitical risks and oil price uncertainty cloud the outlook, executives and an analyst said.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/05/energy-leaders-investment-outlook.html",
-    "image_url": null,
-    "published_at": "2026-11-04T23:23:03.000Z"
-  },
-  {
-    "headline": "Jim Cramer warns investors may be reading too much into Wall Street's post-election rally",
-    "summary": "Cramer warned that Wall Street may be getting ahead of itself following the midterm elections.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/cramer-midterms-ai-stocks.html",
-    "image_url": null,
-    "published_at": "2026-11-04T23:18:56.000Z"
-  },
-  {
-    "headline": "What Wall Street billionaires are saying about Democrats' midterm sweep",
-    "summary": "Billionaire political spending met criticism from ... billionaires in the wake of Tuesday's blue wave election.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/billionaires-musk-branson-democrats-midterms-ai-wall-street.html",
-    "image_url": null,
-    "published_at": "2026-11-04T23:17:56.000Z"
-  },
-  {
-    "headline": "Democrats take Congress in a blue wave. Here's what it means for your money",
-    "summary": "Blue wave gives Democrats control of Congress. Here's how their agenda could affect your money, from healthcare and taxes to student loans and Social Security.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/blue-wave-democrats-control-congress-your-money.html",
-    "image_url": null,
-    "published_at": "2026-11-04T23:11:48.000Z"
-  },
-  {
-    "headline": "Figma sinks after earnings beat as company prioritizes long-term growth with AI changes",
-    "summary": "Figma is letting clients use more artificial intelligence features for the same price. The company would like the move to boost results in the long term.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/figma-fig-q3-earnings-report-2026.html",
-    "image_url": null,
-    "published_at": "2026-11-04T23:02:39.000Z"
-  },
-  {
-    "headline": "What was really behind Wednesday's monster rally? Trump quickly making peace",
-    "summary": "The stock market skyrocketed after a decisive sweep for Democrats in the 2026 midterm elections, a move that Trump's reaction added to.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/stock-market-rally-trump-midterms.html",
-    "image_url": null,
-    "published_at": "2026-11-04T22:55:22.000Z"
-  },
-  {
-    "headline": "Analysis: The Democrats have one chance to extract concessions from Trump. Markets will hate it",
-    "summary": "The next debt-ceiling confrontation could reverse Washington's traditional political roles, raising the possibility of spending concessions, market volatility and a damaging default.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/democrats-trump-debt-ceiling-fight.html",
-    "image_url": null,
-    "published_at": "2026-11-04T22:46:43.000Z"
-  },
-  {
-    "headline": "Voters rebuff data centers in every ballot measure except one during the 2026 midterms",
-    "summary": "Voters in the states at the heart of the AI data center boom pushed back on the buildout on Election Night.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/data-center-ballot-measures-2026-midterm.html",
-    "image_url": null,
-    "published_at": "2026-11-04T22:29:51.000Z"
-  },
-  {
-    "headline": "A massive trade just happened in a leading mortgage lender",
-    "summary": "Options traders make a series of trades post election",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/a-massive-trade-just-happened-in-a-leading-mortgage-lender-watch-options-action-live.html",
-    "image_url": null,
-    "published_at": "2026-11-04T22:24:21.000Z"
-  },
-  {
-    "headline": "Cramer: What must happen for Home Depot to keep its 25% monthlong rally going",
-    "summary": "The question now for patient Home Depot investors like us is whether this is the turning point we've been waiting for, or just another head fake.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/investingclub/2026/11/04/cramer-what-must-happen-for-home-depot-to-keep-its-25percent-monthlong-rally-going.html",
-    "image_url": null,
-    "published_at": "2026-11-04T22:13:45.000Z"
-  },
-  {
-    "headline": "What Republicans' huge loss means for Trump",
-    "summary": "Trump's handling of tariffs, the Iran war and an array of Washington-area construction projects are sure to face sudden pushback from newly empowered Democrats.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/trump-midterm-election-results-congress.html",
-    "image_url": null,
-    "published_at": "2026-11-04T21:50:05.000Z"
-  },
-  {
-    "headline": "Every stock that moved because of the election",
-    "summary": "Some companies took at hit after the election, while others rallied. Here are the biggest names making moves on Wednesday.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/every-stock-thats-moving-as-a-result-of-the-election.html",
-    "image_url": null,
-    "published_at": "2026-11-04T21:48:51.000Z"
-  },
-  {
-    "headline": "E.l.f. Beauty posts 51% sales increase, raises full-year guidance",
-    "summary": "E.l.f. Beauty posted stronger-than-expected quarterly results on Wednesday as the company continues to see broad-based growth across its portfolio.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/elf-beauty-elf-q2-2027-earnings.html",
-    "image_url": null,
-    "published_at": "2026-11-04T21:47:22.000Z"
-  },
-  {
-    "headline": "CVS to split off drugstore business in major breakup of healthcare giant; shares fall 10%",
-    "summary": "The move would reverse the company's $78 billion acquisition of Aetna and dismantle the vertically integrated healthcare conglomerate it created in 2018.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/cvs-to-split-off-drugstore-business.html",
-    "image_url": null,
-    "published_at": "2026-11-04T21:04:13.000Z"
-  },
-  {
-    "headline": "McDonald's stock rises as earnings beat, U.S. restaurants show improvement",
-    "summary": "McDonald's has leaned into discounts to attract budget-conscious diners over the last two years.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/mcdonalds-is-about-to-report-earnings-heres-what-to-expect.html",
-    "image_url": null,
-    "published_at": "2026-11-04T21:02:53.000Z"
-  },
-  {
-    "headline": "Democrats map out an agenda to address affordability and corruption after midterm sweep",
-    "summary": "In control of Congress, Democrats are preparing to pursue legislation to address affordability, while also trying to rein-in President Donald Trump",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/congressional-democrats-affordability-oversight.html",
-    "image_url": null,
-    "published_at": "2026-11-04T20:53:19.000Z"
-  },
-  {
-    "headline": "Crude oil prices fall below $90 a barrel as Vance blames GOP election defeat on Iran war",
-    "summary": "Crude oil prices tumbled Wednesday after Vice President JD Vance blamed the Republicans' steep midterm election losses on the Iran war.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/oil-price-iran-war-us-election-strait-hormuz.html",
-    "image_url": null,
-    "published_at": "2026-11-04T20:14:52.000Z"
-  },
-  {
-    "headline": "CVS Health plans to split itself up. Here's why a breakup could make sense now",
-    "summary": "Analysts say that after a roughly two-year turnaround the company's retail pharmacy business and other units may be strong enough to stand on their own.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/cvs-health-pharmacy-aetna-split.html",
-    "image_url": null,
-    "published_at": "2026-11-04T19:58:41.000Z"
-  },
-  {
-    "headline": "New Flutter CEO bets on FanDuel promotions to win customers as profits suffer",
-    "summary": "Flutter's new CEO Dan Taylor issued his first earnings report as CEO on Wednesday.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/flutter-fanduel-promotions-q3-2026.html",
-    "image_url": null,
-    "published_at": "2026-11-04T19:53:32.000Z"
-  },
-  {
-    "headline": "Hyperscalers and Apple surge after election results remove investor uncertainty",
-    "summary": "Apple, Amazon, Google, Meta and Microsoft stock was up after the midterms, while stocks tied to Trump advisor Elon Musk and data centers fell on Wednesday.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/apple-and-other-big-tech-stocks-surge-after-2026-midterm-elections.html",
-    "image_url": null,
-    "published_at": "2026-11-04T19:37:43.000Z"
-  },
-  {
-    "headline": "Trump hammers Fox News, blaming network for GOP losses as ratings slide",
-    "summary": "Trump is a frequent critic of media companies, especially broadcasters that he views as being biased against him.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/trump-fox-news-gop-midterm-losses.html",
-    "image_url": null,
-    "published_at": "2026-11-04T18:37:11.000Z"
-  },
-  {
-    "headline": "Uber beats on revenue, CEO tells CNBC the company is 'investing significantly' to add drivers",
-    "summary": "Uber reported better-than-expected revenue but its mobility unit faced higher fuel costs overseas and tighter driver supply.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/uber-stock-q3-2026-earnings.html",
-    "image_url": null,
-    "published_at": "2026-11-04T17:04:32.000Z"
-  },
-  {
-    "headline": "Elon Musk’s record election bet backfired. The backlash may reach beyond one billionaire",
-    "summary": "Elon Musk's $474 million election gamble falters as Democrats threaten his Texas empire.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/elon-musk-midterms-ai-data-centers.html",
-    "image_url": null,
-    "published_at": "2026-11-04T15:29:01.000Z"
-  },
-  {
-    "headline": "SpaceX signs deal with Qualcomm to provide network technology for U.S. mobile service",
-    "summary": "SpaceX struck a multiyear deal with Qualcomm to build out base stations for its Starlink Mobile cellular network.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/spacex-strikes-deal-with-qualcomm-for-mobile-network-infrastructure.html",
-    "image_url": null,
-    "published_at": "2026-11-04T13:53:54.000Z"
-  },
-  {
-    "headline": "Americans have said 'NO TO WAR,' Iran speaker says as Democrats take Congress",
-    "summary": "Ghalibaf said that \"Conscience or the cost of living, Americans said NO TO WAR, and we endorse this message.\"",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/us-midterm-elections-iran-war-speaker.html",
-    "image_url": null,
-    "published_at": "2026-11-04T13:43:31.000Z"
-  },
-  {
-    "headline": "5 midterm election takeaways: Tech billionaires suffer as Democrats drub Republicans",
-    "summary": "Elon Musk's spending may have become a liability as voters in exit polls raised concerns about government corruption and the growing influence of billionaires.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/midterm-election-blue-wave-trump-billionaires.html",
-    "image_url": null,
-    "published_at": "2026-11-04T12:51:00.000Z"
-  },
-  {
-    "headline": "What Trump losing power over Congress means for Iran, Ukraine and foreign policy",
-    "summary": "Democratic control of Congress could bring greater scrutiny of Trump’s handling of the Iran and Ukraine wars, while leaving him broad foreign-policy powers.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/democrats-congress-trump-foreign-policy.html",
-    "image_url": null,
-    "published_at": "2026-11-04T12:07:08.000Z"
-  },
-  {
-    "headline": "SpaceX, Tesla fall over 4% on Democrats' big win; AI stocks mixed",
-    "summary": "AI fortunes were mixed as premarket trading opened on Wednesday.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/ai-stocks-texas-governor-data-centers.html",
-    "image_url": null,
-    "published_at": "2026-11-04T11:35:52.000Z"
-  },
-  {
-    "headline": "Euro zone inflation hits 4% for first time in three years as interest rate hike looms",
-    "summary": "It was driven by energy inflation, which surged above 20% in October.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/euro-zone-cpi-inflation-october-ecb-rate-hike.html",
-    "image_url": null,
-    "published_at": "2026-11-04T10:47:30.000Z"
-  },
-  {
-    "headline": "U.S. midterm elections in pictures: Democrats' sweeping victories deliver rebuke to Trump",
-    "summary": "Democrats scored sweeping victories in the U.S. midterm elections on Wednesday, flipping key Republican-held seats in Congress.",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/us-midterm-elections-in-pictures-democrats-republicans-trump.html",
-    "image_url": null,
-    "published_at": "2026-11-04T10:47:19.000Z"
-  },
-  {
-    "headline": "Novo shares jump as Wegovy pill sales impress, drugmaker hikes outlook",
-    "summary": "Novo posted quarterly earnings ahead of expectations early Wednesday as sales of its Wegovy pill blew past estimates",
-    "publisher": "CNBC",
-    "url": "https://www.cnbc.com/2026/11/04/novo-q3-earnings-wegovy-sales.html",
-    "image_url": null,
-    "published_at": "2026-11-04T10:40:51.000Z"
   }
 ]
